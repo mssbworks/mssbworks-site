@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>muku</title>
-<meta name="description" content="muku は、アルバイトから店長、シェフ、経営者まで、全員が同じアプリで同じ数字を見る、飲食店の Web アプリです。お店の登録は1月1日から。0円で始められます。">
+<title>muku｜全員が同じ数字を見る、飲食店の Web アプリ</title>
+<meta name="description" content="muku は、アルバイトから店長、シェフ、経営者まで、全員が同じアプリで同じ数字を見る、飲食店の Web アプリです。お店の登録は1月1日から。0円から始められます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="muku｜全員が同じ数字を見る、飲食店の Web アプリ">
+<meta property="og:description" content="だれにどの数字まで見せるかは、経営者が決めます。お店の登録は1月1日から。0円から始められます。">
 <meta name="theme-color" content="#FFFFF0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1B1A17" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="img/icon-180.png">
@@ -19,34 +22,31 @@
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="./">muku</a>
-    <nav><a href="#miseru">見せる数字</a><a href="#ryokin">料金</a><a href="#nagare">お知らせ</a></nav>
+    <nav><a href="#miseru">数字</a><a href="#tsukaeru">レジ</a><a href="#ryokin">料金</a><a href="#nagare">お知らせ</a></nav>
   </div>
 </header>
 
 <main class="wrap">
   <div class="hajime" data-sec="hajime">
-    <p class="muke">お店の数字を任せられる店長を、育てたい経営者の方へ</p>
-    <h1><span class="kire">muku は、アルバイトから</span><span class="kire">店長、シェフ、経営者まで、</span><span class="kire">全員が同じアプリで</span><span class="kire">同じ数字を見る、</span><span class="kire">飲食店の Web アプリです。</span></h1>
-    <p>だれにどの数字まで見せるかは、経営者が決めます。見せた数字は、経営者も店長もシェフも、同じ画面で見ます。</p>
-    <a class="btn" data-rondo-cta data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=lp">1月1日のお知らせを受け取る</a>
-    <p class="ato sub">お店の登録は1月1日からです。それまでは、ボタンの先でメールアドレスを入れておくと、1月1日にお知らせが届きます。</p>
+    <div class="hajime-ji">
+      <p class="muke">お店の数字を任せられる店長を、育てたい経営者の方へ</p>
+      <h1><span class="kire">muku は、アルバイトから</span><span class="kire">店長、シェフ、経営者まで、</span><span class="kire">全員が同じアプリで</span><span class="kire">同じ数字を見る、</span><span class="kire">飲食店の Web アプリです。</span></h1>
+      <p>店長やシェフが、お店の売上と原価を自分のスマホで見ます。だれにどの数字まで見せるかは、経営者が決めます。</p>
+      <a class="btn" data-rondo-cta data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=lp">1月1日のお知らせを受け取る</a>
+      <p class="ato sub">お店の登録は1月1日からで、0円から始められます。ボタンの先でメールアドレスを入れておくと、1月1日にお知らせが届きます。</p>
+    </div>
+    <div class="hajime-e">
+      <figure class="waku"><img src="img/dash.webp" alt="ダッシュボードの画面。9月の売上 3,478,864円（前年比 102%、前月比 104%、予算比 95%）、客数 659人、客単価 5,279円、組単価 13,278円、原価率 29.0%（前月比 +0.8pt）" width="780" height="1000"></figure>
+      <p class="sub">見本のお店「Trattoria dal Terzo」の9月を、店長が開いた画面です。名前と数字は見本用に作りました。</p>
+    </div>
   </div>
 
   <section class="setsu" id="miseru" data-sec="miseru">
     <h2>だれに、どの数字まで見せるか</h2>
-    <p>下は、同じお店の同じ月を、4つの役職で開いた画面です。</p>
-    <ul class="yon">
-      <li><p class="na">スタッフ</p><figure class="waku"><img src="img/dash_staff.webp" alt="スタッフのダッシュボード。9月の売上 3,478,864円、客数 659人、客単価 5,279円、組単価 13,278円、原価率 29.0%。売上と原価の2つの段" width="585" height="1040"></figure></li>
-      <li><p class="na">シェフ</p><figure class="waku"><img src="img/dash_chef.webp" alt="シェフのダッシュボード。スタッフと同じ、売上と原価の2つの段" width="585" height="1040"></figure></li>
-      <li><p class="na">店長</p><figure class="waku"><img src="img/dash_tencho.webp" alt="店長のダッシュボード。スタッフと同じ、売上と原価の2つの段" width="585" height="1040"></figure></li>
-      <li><p class="na">経営者</p><figure class="waku"><img src="img/dash_keiei.webp" alt="経営者のダッシュボード。売上と原価の下に、人件費（人件費率・人時売上）と PL（FL 比率）の段が続く" width="585" height="1590"></figure></li>
-    </ul>
-    <p class="sub yon-chu">見本のお店「Trattoria dal Terzo」の9月です。名前と数字は見本用に作りました。このお店は、人件費と PL を経営者だけに見せています。</p>
-
-    <h3 class="hyo-dai">登録した時に、役職ごとに見える数字</h3>
+    <p>数字を任せる前に、オーナー（経営者）が、だれにどこまで見せるかを決めます。登録した時は、下の表のとおりです。</p>
     <div class="hyo-waku">
       <table class="kazu maru">
-        <thead><tr><th></th><th>売上</th><th>原価</th><th>人件費</th><th>PL</th></tr></thead>
+        <thead><tr><th></th><th>売上</th><th>原価</th><th>人件費</th><th>PL<small>損益</small></th></tr></thead>
         <tbody>
           <tr><td>オーナー<small>経営者</small></td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
           <tr><td>マネージャー<small>店長など</small></td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
@@ -56,36 +56,44 @@
       </table>
     </div>
     <p class="sub">○ が見える数字です。原価・人件費・PL の画面は、ライト（月4,800円）からです。</p>
-
-    <div class="futatsu">
-      <figure class="waku"><img src="img/role.webp" alt="権限の画面の、マネージャーとシェフの所。売上・原価・レシピ・シフトなどの項目が「編集」「閲覧」に分かれて並ぶ。下に、役職を足すボタン" width="780" height="1260"></figure>
-      <div class="bun">
-        <p>どの数字をどの役職に見せるかは、オーナーが「権限」の画面で選び直せます。項目ごとに、見るだけ（閲覧）か、入れて直せる（編集）かを選びます。</p>
-        <p>役職は足せます。名前も、店長・料理長・副店長など、お店の呼び方に変えられます。</p>
-      </div>
-    </div>
+    <p>オーナーは、役職ごと・項目ごとに、見せない（なし）、見るだけ（閲覧）、入れて直せる（編集）を選び直せます。上の見本のお店は、人件費と PL を経営者だけにしています。</p>
+    <p>役職は足せます。名前も、店長・料理長・副店長など、お店の呼び方に変えられます。</p>
+    <p>PL を見せると、人件費の合計が見えます。月給の人が少ないお店では、1人ずつの月給の見当が付きます。</p>
   </section>
 
   <section class="setsu" id="genka" data-sec="genka">
     <h2>店長やシェフが見る、原価の画面</h2>
     <p class="sub">ライト（月4,800円）からです。</p>
     <div class="futatsu">
-      <figure class="waku"><img src="img/genka.webp" alt="原価の画面。2026年9月。実際の原価率 29.0%、理論原価率 26.9%、理論との差 +2.1pt、前月比 +0.8pt。売上 3,478,864円、食材の仕入れ 1,015,677円、理論との差額 +73,109円" width="780" height="1973"></figure>
+      <figure class="waku"><img src="img/genka.webp" alt="原価の画面。2026年9月。実際の原価率 29.0%、理論原価率 26.9%、理論との差 +2.1pt、前月比 +0.8pt。売上 3,478,864円、食材の仕入れ 1,015,677円、月末の在庫 287,528円、理論との差額 +73,109円" width="780" height="1720"></figure>
       <div class="bun">
         <p>見本のお店の9月は、実際の原価率が29.0%です。レシピから出した率（画面の「理論原価率」）は26.9%で、差は2.1pt（ポイント）、金額にすると月73,109円です。</p>
         <p>前の月からは、0.8pt 上がりました。</p>
-        <p>原価率が上がった月は、経営者とシェフが同じ画面を開いて、同じ数字から話を始められます。理論原価率を出すには、品ごとのレシピを入れます。</p>
+        <p>原価率が上がった月は、経営者とシェフが同じ画面を開いて、理論との差から話を始められます。理論原価率を出すには、品ごとのレシピを入れます。</p>
+        <h3>分からない数字は、AI に聞けます</h3>
+        <p>自分のスマホから、ask muku（AI）に文で聞きます。「9月の原価率が上がった理由を、数字で教えて」のように打ちます。答えは、聞いた人に見せている数字から出ます。</p>
+        <p>聞けるのは、ライトで月50回、スタンダードで月150回です。お店ごとに、メンバーで合わせて数えます。フリーでは、お試しを始めた日から30日の間に20回試せます。</p>
+        <p>AI は間違う事があります。値段や仕入れを決める前に、元の数字を画面で確かめてください。</p>
       </div>
     </div>
+  </section>
 
-    <h3>分からない数字は、AI に聞けます</h3>
-    <p>分からない数字は、自分のスマホから ask muku（AI）に文で聞けます。答えは、聞いた人に見せている数字から出ます。</p>
-    <p>聞けるのは、ライトで月50回、スタンダードで月150回です。お店ごとに、メンバーで合わせて数えます。</p>
-    <p>AI は間違う事があります。値段や仕入れを決める前に、元の数字を画面で確かめてください。</p>
-
-    <h3>週ごとに振り返ります</h3>
-    <p>週ごとに、やることと、売上や客単価などの目標を本人が決めます。結果の数字は、muku が数えます。</p>
-    <p>書いた物はお店のメンバーが読めます。本人だけが読むゴールも作れます。</p>
+  <section class="setsu" id="sodateru" data-sec="sodateru">
+    <h2>店長やシェフを育てるために、muku にある物</h2>
+    <dl class="reji-hyo kawaru">
+      <div>
+        <dt>振り返り</dt>
+        <dd>週ごとに、やることと、売上や客単価などの目標を本人が決めます。結果の数字は、muku が出します。お店のメンバーが読めて、本人だけが読むゴールも作れます。フリー（0円）から使えます。</dd>
+      </div>
+      <div>
+        <dt>お店のこと</dt>
+        <dd>お店の考えを項目ごとに書いておくと、入ったばかりの人が読めます。フリーから使えます。</dd>
+      </div>
+      <div>
+        <dt>スタンダード（月9,800円）で足される物</dt>
+        <dd>振り返りで決めた「やること」に、確かめる数字の候補を AI が出します。振り返りの「まとめ」では、週ごと・3か月・半年の数字を並べて読めます。</dd>
+      </div>
+    </dl>
   </section>
 
   <section class="setsu" id="tsukaeru" data-sec="tsukaeru">
@@ -102,17 +110,14 @@
       </div>
       <div>
         <dt>そのほかの POSレジ</dt>
-        <dd>売上のファイルを1つ、muku の画面から運営に送ります。運営がそのファイルを見て、muku で読めるようにします。読めるかどうかは、ファイルを見てからお伝えします。</dd>
+        <dd>売上のファイルを1つ、muku の画面から運営に送ります。初めは、金額と名前を隠して送ります。運営がそのファイルを見て、muku で読めるようにします。読めるかどうかは、ファイルを見てからお伝えします。</dd>
       </div>
     </dl>
-    <p>売上は、お店の人がファイルを選んで入れます。POSレジから自動で取り込む機能はありません。</p>
+    <p>POSレジから自動で取り込む機能はありません。</p>
 
     <h3>お店の人が入れる物</h3>
-    <p>毎月入れるのは、POSレジの売上のファイル、仕入れ（納品書）、家賃などの経費です。仕入れは、納品書を読み取って入れられます。</p>
+    <p>売上のほかに入れるのは、仕入れ（納品書）と、家賃などの経費です。どちらもライトからです。仕入れは、納品書を読み取って入れられます。</p>
     <p>ホワイトボード（その日の予定と仕込み）・日報・シフトと打刻は、フリー（0円）で、どの POSレジのお店でも使えます。</p>
-
-    <h3>2店以上の会社</h3>
-    <p>メンバーはお店ごとに招くので、招かれていないお店の数字は見えません。全店を並べた表は、スタンダードからです。</p>
   </section>
 
   <section class="setsu" id="ryokin" data-sec="ryokin">
@@ -124,8 +129,10 @@
       <tr><th>ビジネス</th><td>AI の使い方を、運営に相談する。月に1回、1時間の<span class="nw">オンラインの相談</span></td><td class="en">29,800円<small>／月</small></td></tr>
     </table>
     <p class="sub">1店あたりの額です（税抜）。お店のメンバーの人数では変わりません。</p>
-    <p>店長やシェフに原価と利益の画面を見せるなら、ライトからです。</p>
-    <p>2店以上の会社は、プランを会社で1つにそろえて、お店の数の分かかります。スタンダードで2店なら、月<span class="nw">19,600円</span>です。</p>
+    <p>上のプランには、下のプランでできる事が全部入ります。店長やシェフに原価と PL の画面を見せるなら、ライトからです。</p>
+    <p>ビジネスのご契約は3か月からで、お受けするのは5社までです。</p>
+    <p>2店以上の会社は、プランを会社で1つにそろえます。料金は、お店の数だけかかります。スタンダードで2店なら、月<span class="nw">19,600円</span>です。</p>
+    <p>メンバーはお店ごとに招くので、招かれていないお店の数字は見えません。全店を並べた表は、スタンダードからです。</p>
     <p>フリーに期限はありません。有料のプランに自動で上がる事もありません。フリーで見られる売上は、直近3か月です。</p>
   </section>
 
@@ -133,11 +140,11 @@
     <h2>1月1日までの流れ</h2>
     <ol class="dan">
       <li>［1月1日のお知らせを受け取る］を押して、メールアドレスを入れます。</li>
-      <li>確認のメールが届きます。メールの中のボタンを押すと、受け取りの登録が済みます。</li>
+      <li>確認のメールが届きます。48時間のうちに、メールのリンクを開いて、開いたページのボタンを押すと、受け取りの登録が済みます。</li>
       <li>お礼のメールが届きます。</li>
       <li>1月1日に、お店を登録するページのお知らせが届きます。</li>
     </ol>
-    <p>確認のあと、年内にお送りするのは、お礼と1月1日のお知らせの2通だけです。</p>
+    <p>確認のあとにお送りするのは、お礼と1月1日のお知らせの2通だけです。</p>
     <p>muku は、スマホのブラウザで開いて使います。ストアから入れるアプリはありません。</p>
     <a class="btn" data-rondo-cta data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=lp">1月1日のお知らせを受け取る</a>
   </section>
@@ -146,7 +153,7 @@
     <h2>お店の数字の扱い</h2>
     <ul class="ten">
       <li>売上や原価の数字は、お店の端末で暗号にしてから muku に置きます。暗号を解く鍵はお店の端末にあり、運営は読めません。</li>
-      <li>運営が読むのは、お店が問い合わせや相談に書いた文と写真、金額と名前を隠さずに運営へ送った POSレジのファイル、お店が運営にも鍵を持たせた時の数字です。</li>
+      <li>運営が読むのは、お店が問い合わせや相談に書いた文と写真、問い合わせで送った POSレジのファイル（金額と名前を隠した物も）、お店が運営にも鍵を持たせた時の数字です。隠して送ったファイルは、届いてから7日で消します。</li>
       <li>店名・打刻の時刻・シフトの希望などは、暗号にせずに置いています。</li>
       <li>ask muku など AI の機能を使った時は、聞いた文と、答えに要るお店の数字が、AI の会社（Anthropic 社）に渡ります。</li>
       <li>お知らせの登録でお預かりするメールアドレスは、お知らせを送るために使います。</li>

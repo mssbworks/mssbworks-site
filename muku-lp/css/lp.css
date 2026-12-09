@@ -1,20 +1,9 @@
 /* CM から来た人が開く1枚（12/9）。土台は iriguchi.css。ここは、この1枚だけの足し */
-.hajime { display: block; padding: 24px 0 32px; }
 .hajime .muke { color: var(--sub); font-size: 14px; margin: 0 0 10px; }
-.hajime h1 { max-width: 30em; }
-.hajime p { max-width: 42em; }
 .hajime .btn { margin-top: 4px; }
 .hajime .ato { margin: 12px 0 0; }
-@media (min-width: 720px) { .hajime { padding-top: 48px; } }
-
-/* 4つの役職のダッシュボード */
-.yon { list-style: none; margin: 24px 0 8px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; align-items: start; }
-.yon li { min-width: 0; }
-.yon .na { font-size: 14px; color: var(--sub); margin: 0 0 4px 4px; }
-.yon .waku { max-width: none; border-radius: 14px; }
-.yon .waku::before { content: none; }
-@media (min-width: 720px) { .yon { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
-.yon-chu { margin: 0 0 4px; }
+.hajime-e .waku::before { content: none; }
+table.kazu.maru th small { display: block; font-size: 11px; }
 
 /* 文と写しを並べる段 */
 .futatsu { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 20px 0 8px; align-items: start; }
@@ -23,6 +12,7 @@
 @media (min-width: 720px) { .futatsu { grid-template-columns: 300px 1fr; gap: 40px; } .futatsu .waku { margin: 0; } }
 
 section.setsu h3 { margin-top: 28px; margin-bottom: 8px; }
+.futatsu .bun h3 { margin-top: 24px; }
 section.setsu h3.hyo-dai { margin-top: 32px; }
 table.kazu.maru td:first-child small { display: block; color: var(--sub); font-size: 12px; line-height: 1.4; white-space: normal; }
 table.kazu.maru td:first-child { white-space: normal !important; }
