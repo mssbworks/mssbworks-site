@@ -1,0 +1,250 @@
+/* muku の入口のページと料金のページ（12/3）。
+   調子は muku の画面（web/worker/public/style.css）に合わせる：字は 16 が土台、題は 20、太字は使わない、押す物は墨の塗り。
+   色は mssb-brand の tokens：地は象牙、muku の字だけ椋の葉の緑、気をつける字は朱。 */
+:root {
+  color-scheme: light dark;
+  --ji: #FFFFF0;        /* 象牙（tokens の企業の地） */
+  --men: #FFFFFF;       /* カード・写しの枠の中 */
+  --sumi: #24221E;      /* 字（muku の画面と同じ墨） */
+  --sub: #5F5B52;       /* 補足 */
+  --sen: #E6E3D6;       /* 区切り */
+  --sen2: #D5D1C1;
+  --midori: #2E6E4E;    /* 椋の葉の緑：muku のワードマークだけ */
+  --oshi-ji: #24221E;   /* 押す物の地 */
+  --oshi-moji: #FFFFFF;
+  --oshi-noru: #3A3731;
+  --fuda: #F2EFE6;      /* 小さい札の面 */
+  --font: "BIZ UDPGothic", "BIZ UDPゴシック", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, sans-serif;
+  --latin: "Helvetica Neue", Arial, sans-serif;
+  --r: 14px; --r-btn: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ji: #1B1A17; --men: #24221E; --sumi: #EDEAE0; --sub: #A9A493; --sen: #36332D; --sen2: #48443C;
+    --midori: #7FB89A; --oshi-ji: #EDEAE0; --oshi-moji: #1B1A17; --oshi-noru: #D9D5C8; --fuda: #2E2B26;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--ji); color: var(--sumi);
+  font-family: var(--font); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+  line-break: strict; overflow-wrap: anywhere;
+}
+a { color: inherit; text-underline-offset: 3px; }
+h1, h2, h3, b, strong, th { font-weight: 400; }
+p, li, dd { text-wrap: pretty; }
+p { margin: 0 0 12px; }
+section.setsu > p, .hajime.hitotsu > p { max-width: 42em; }
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+.sub { color: var(--sub); font-size: 14px; }
+.nw, .kire { white-space: nowrap; }
+.kire { display: inline-block; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 1000px) { .wrap { max-width: 1000px; } }
+section[id] { scroll-margin-top: 12px; }
+
+/* 上の帯 */
+.top { border-bottom: 1px solid var(--sen); background: var(--ji); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 52px; }
+.wordmark {
+  font-family: var(--latin); font-weight: 500; letter-spacing: .04em; color: var(--midori);
+  font-size: 22px; text-decoration: none; line-height: 1; display: inline-flex; align-items: center; min-height: 44px;
+}
+.top nav { display: flex; gap: 4px; margin-right: -8px; }
+.top nav a { text-decoration: none; font-size: 15px; display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 8px; }
+
+/* 1画面目 */
+.hajime { padding: 24px 0 36px; }
+.hajime h1 { font-size: 21px; line-height: 1.6; margin: 0 0 12px; letter-spacing: .02em; }
+.hajime .zero { margin: 0 0 16px; }
+.reji { margin: 10px 0 0; }
+.reji a { white-space: nowrap; }
+.osu-narabi { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+.hajime-e { margin: 24px auto 0; max-width: 330px; }
+.hajime-e .sub { margin: 8px 4px 0; }
+.hajime-e .waku { max-width: none; }
+@media (min-width: 720px) {
+  .hajime { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; padding-top: 48px; }
+  .hajime h1 { font-size: 25px; }
+  .hajime-e { margin-top: 0; max-width: none; }
+  .hajime.hitotsu { display: block; }
+}
+@media (min-width: 1000px) { .hajime { grid-template-columns: 1fr 330px; gap: 64px; } .hajime h1 { font-size: 27px; } }
+
+/* 押す物 */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px;
+  padding: 10px 22px; border-radius: var(--r-btn); background: var(--oshi-ji); color: var(--oshi-moji);
+  font: inherit; font-size: 16px; text-decoration: none; border: 0; cursor: pointer;
+}
+.btn:hover { background: var(--oshi-noru); }
+.btn:focus-visible, a:focus-visible { outline: 2px solid var(--midori); outline-offset: 3px; }
+.ya { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+
+/* 節 */
+section.setsu { padding: 36px 0 4px; border-top: 1px solid var(--sen); margin-top: 32px; }
+.hajime + section.setsu { margin-top: 0; }
+.hajime.hitotsu { padding-bottom: 36px; }
+@media (min-width: 720px) { .hajime + section.setsu { margin-top: 48px; } }
+h2 { font-size: 20px; line-height: 1.5; margin: 0 0 14px; letter-spacing: .02em; }
+h3 { font-size: 17px; line-height: 1.5; margin: 0 0 4px; }
+
+/* 写しの並び */
+.waku { margin: 0; max-width: 300px; border: 1px solid var(--sen2); border-radius: 18px; overflow: hidden; background: #FFFFFF; }
+.waku img { display: block; width: 100%; height: auto; }
+.waku figcaption { font-size: 13px; line-height: 1.5; color: var(--sub); padding: 8px 12px; border-top: 1px solid var(--sen); background: var(--men); }
+.waku.hitori { margin: 20px auto 8px; }
+.narabi { list-style: none; margin: 16px 0 8px; padding: 0; display: grid; grid-template-columns: 1fr; gap: 32px; }
+.narabi li { display: flex; flex-direction: column; min-width: 0; }
+.narabi .waku { width: 100%; max-width: 330px; margin: 10px auto 12px; }
+.narabi .setsumei p:last-child, .ask .setsumei p:last-child { margin-bottom: 0; }
+.dare { color: var(--sub); font-size: 14px; margin: 0; }
+@media (min-width: 720px) { .narabi { grid-template-columns: 1fr 1fr; gap: 36px 28px; } .narabi .waku { margin-left: 0; } }
+@media (min-width: 1000px) { .narabi { grid-template-columns: 1fr 1fr 1fr; gap: 32px; } .narabi .waku { max-width: none; } }
+/* ask muku の答え（スマホは 題→文→答えの写し→終わりの写し→文 の順。パソコンは左に答えの写し） */
+.ask { margin: 28px 0 8px; padding-top: 28px; border-top: 1px solid var(--sen); display: flex; flex-direction: column; gap: 12px; }
+.ask .migi { display: contents; }
+.ask .atama { order: 1; } .ask .s1 { order: 2; } .ask .e1 { order: 3; } .ask .naka { order: 4; } .ask .e2 { order: 5; } .ask .s2 { order: 6; }
+.ask .waku { width: 100%; max-width: 330px; align-self: center; }
+.ask .naka { color: var(--sub); font-size: 14px; text-align: center; margin: 4px 0 0; }
+@media (min-width: 720px) {
+  .ask { display: grid; grid-template-columns: 300px 1fr; grid-template-rows: repeat(5, auto) 1fr; gap: 12px 40px; align-items: start; }
+  .ask .e1 { grid-column: 1; grid-row: 1 / -1; }
+  .ask .atama, .ask .s1, .ask .naka, .ask .e2, .ask .s2 { grid-column: 2; }
+  .ask .naka { text-align: left; }
+  .ask .waku { align-self: start; justify-self: start; }
+}
+@media (min-width: 1000px) {
+  .ask { grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto auto auto 1fr; gap: 12px 32px; }
+  .ask .waku { max-width: none; }
+  .ask .atama { grid-column: 1; grid-row: 1; } .ask .s1 { grid-column: 1; grid-row: 2 / -1; }
+  .ask .e1 { grid-column: 2; grid-row: 1 / -1; }
+  .ask .naka { grid-column: 3; grid-row: 1; align-self: end; } .ask .e2 { grid-column: 3; grid-row: 2; } .ask .s2 { grid-column: 3; grid-row: 3; }
+}
+
+/* 線だけの表（レジ・AI・お支払い） */
+dl.reji-hyo { margin: 4px 0 16px; border-top: 1px solid var(--sen); }
+dl.reji-hyo > div { padding: 12px 0; border-bottom: 1px solid var(--sen); }
+dl.reji-hyo dt { margin: 0 0 2px; color: var(--sub); font-size: 15px; }
+dl.reji-hyo dd { margin: 0; }
+section.setsu > dl.reji-hyo:last-child > div:last-child, section.setsu > dl.reji-hyo:last-child { border-bottom: 0; margin-bottom: 0; }
+@media (min-width: 720px) { dl.reji-hyo > div { display: grid; grid-template-columns: 240px 1fr; gap: 24px; } dl.reji-hyo dt { font-size: 16px; } }
+
+/* 料金の4行 */
+.gaku { width: 100%; border-collapse: collapse; margin: 4px 0 14px; }
+.gaku th, .gaku td { padding: 10px 0; border-bottom: 1px solid var(--sen); text-align: left; vertical-align: top; }
+.gaku th { white-space: nowrap; padding-right: 14px; }
+.gaku td { color: var(--sub); font-size: 15px; padding-right: 10px; }
+.gaku td.en { text-align: right; white-space: nowrap; color: var(--sumi); font-size: 17px; padding-right: 0; font-family: var(--latin); }
+.gaku small { font-family: var(--font); font-size: 13px; color: var(--sub); }
+.gaku tr:first-child > * { border-top: 1px solid var(--sen); }
+.gaku.nidan { max-width: 360px; }
+@media (max-width: 560px) {
+  .gaku:not(.nidan) tr { display: grid; grid-template-columns: 1fr auto; }
+  .gaku:not(.nidan) th, .gaku:not(.nidan) td.en { border-bottom: 0; padding-bottom: 0; }
+  .gaku:not(.nidan) td.en { grid-column: 2; grid-row: 1; }
+  .gaku:not(.nidan) td:not(.en) { grid-column: 1 / -1; padding-top: 2px; }
+  .gaku:not(.nidan) tr:first-child td:not(.en) { border-top: 0; }
+}
+
+/* 箇条 */
+ul.ten { margin: 0 0 12px; padding-left: 1.2em; }
+ul.ten li { margin: 0 0 10px; }
+ol.dan { margin: 0 0 20px; padding: 0; list-style: none; counter-reset: dan; }
+ol.dan li { counter-increment: dan; position: relative; padding: 10px 0 10px 36px; border-top: 1px solid var(--sen); }
+ol.dan li:last-child { border-bottom: 1px solid var(--sen); }
+ol.dan li::before { content: counter(dan); position: absolute; left: 4px; top: 10px; font-family: var(--latin); color: var(--sub); }
+
+/* 運営 */
+dl.unei { display: grid; grid-template-columns: 11em 1fr; gap: 6px 12px; margin: 0 0 12px; }
+dl.unei dt { color: var(--sub); font-size: 14px; padding-top: 2px; }
+dl.unei dd { margin: 0; }
+@media (max-width: 480px) { dl.unei { grid-template-columns: 1fr; gap: 0; } dl.unei dd { margin-bottom: 10px; } }
+
+/* 下 */
+.shimai { padding: 32px 0 24px; border-top: 1px solid var(--sen); margin-top: 32px; }
+footer { border-top: 1px solid var(--sen); padding: 16px 0 40px; font-size: 14px; color: var(--sub); margin-top: 32px; }
+.shimai + footer, .shimai ~ footer { margin-top: 0; }
+footer ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 20px; }
+footer a { text-decoration: none; display: inline-flex; min-height: 44px; align-items: center; color: var(--sumi); }
+[data-tsunagi][role="button"] { cursor: pointer; }
+.mada-fuda {
+  position: fixed; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); max-width: 420px; margin: 0 auto;
+  padding: 14px 16px; border-radius: var(--r-btn); background: var(--oshi-ji); color: var(--oshi-moji); font-size: 14px; text-align: center;
+  opacity: 0; transform: translateY(8px); transition: opacity .16s ease-out, transform .16s ease-out; pointer-events: none; z-index: 20;
+}
+.mada-fuda.mieru { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .mada-fuda { transition: none; } }
+
+/* 料金のページ */
+.fuda4 { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 8px 0 16px; }
+@media (min-width: 720px) { .fuda4 { grid-template-columns: 1fr 1fr; } }
+.fuda { background: var(--men); border: 1px solid var(--sen); border-radius: var(--r); padding: 16px 18px; }
+.fuda h3 { margin: 0; font-size: 16px; }
+.fuda .en { font-size: 26px; line-height: 1.3; margin: 4px 0 2px; font-family: var(--latin); }
+.fuda .en small { font-family: var(--font); font-size: 14px; color: var(--sub); margin-left: 4px; }
+.fuda .muke { font-size: 15px; color: var(--sub); margin: 0 0 10px; }
+.fuda ul { margin: 0; padding-left: 1.1em; }
+.fuda ul li { margin: 0 0 4px; }
+.fuda .ato { margin: 10px 0 0; padding-top: 10px; border-top: 1px dashed var(--sen2); font-size: 15px; color: var(--sub); }
+.junbi { display: inline-block; font-size: 12px; line-height: 1.4; padding: 1px 6px; border-radius: 6px; background: var(--fuda); color: var(--sub); margin-left: 8px; white-space: nowrap; vertical-align: 2px; letter-spacing: 0; }
+.hyo-dai { margin: 24px 0 8px; }
+.hyo-waku { overflow: hidden; margin: 0 0 12px; border: 1px solid var(--sen); border-radius: var(--r); background: var(--men); }
+table.kurabe, table.kazu { border-collapse: collapse; width: 100%; }
+table.kurabe th, table.kurabe td, table.kazu th, table.kazu td { padding: 10px 12px; border-bottom: 1px solid var(--sen); text-align: left; vertical-align: top; }
+table.kurabe tr:last-child td, table.kazu tr:last-child td { border-bottom: 0; }
+table.kurabe thead th, table.kazu thead th { color: var(--sub); font-size: 13px; background: var(--ji); }
+table.kurabe tr.midashi th { background: var(--ji); font-weight: 400; color: var(--sumi); font-size: 15px; padding: 8px 12px; }
+table.kurabe td { padding-left: 24px; }
+.chu { display: block; color: var(--sub); font-size: 13px; line-height: 1.5; margin-top: 2px; }
+table.kurabe tr:not(.midashi) { display: block; padding: 10px 12px 10px 24px; border-bottom: 1px solid var(--sen); }
+table.kurabe tbody, table.kurabe { display: block; }
+table.kurabe tr.midashi { display: block; } table.kurabe tr.midashi th { display: block; }
+table.kurabe tr:not(.midashi) td { display: block; padding: 0; border: 0; }
+table.kurabe td.chu:empty { display: none; }
+table.kurabe tr:last-child { border-bottom: 0; }
+@media (min-width: 720px) {
+  table.kurabe tr:not(.midashi) { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: baseline; }
+  table.kurabe td.chu { margin-top: 0; font-size: 14px; }
+}
+table.kazu td:not(:first-child), table.kazu th:not(:first-child) { text-align: right; white-space: nowrap; padding-left: 4px; }
+table.kazu td:not(:first-child) .chu { white-space: normal; }
+table.kazu thead th { white-space: normal !important; line-height: 1.4; vertical-align: bottom; }
+@media (max-width: 480px) { table.kazu th, table.kazu td { padding: 10px 6px; font-size: 15px; } table.kazu td:first-child, table.kazu th:first-child { padding-left: 12px; } table.kazu td:last-child, table.kazu th:last-child { padding-right: 12px; } }
+h2 .junbi { vertical-align: 4px; }
+
+/* 4版目の足し */
+.ato-bun { margin-top: 20px; }
+footer .moto { margin: 4px 0 0; }
+.hyo-dai { margin-top: 36px; }
+table.kazu td:first-child, table.kazu th:first-child { width: 34%; }
+@media (min-width: 720px) {
+  .narabi .waku { background: #FFFFFF; }
+  #gamen .narabi .waku { aspect-ratio: 600 / 1102; }
+  #shime .narabi .waku { aspect-ratio: 780 / 1390; }
+}
+main [data-tsunagi]:not(.btn) { text-decoration: underline; }
+.waku::before { content: "見本の画面"; display: block; font-size: 12px; line-height: 1.5; color: var(--sub); background: var(--fuda); padding: 3px 14px; border-bottom: 1px solid var(--sen); }
+table.kurabe tr.midashi th { font-size: 16px; background: var(--fuda); }
+table.kazu thead th, table.kazu td { white-space: nowrap !important; }
+table.kazu td:first-child, table.kazu th:first-child { width: auto; }
+@media (max-width: 480px) { table.kazu th, table.kazu td { font-size: 14px; padding: 10px 5px; } }
+
+/* 5版目の足し（12/4 検品1周目）：項目の頭を本文より強く・役職の表の ○ を列の中央に・だれが何をするかの表・文の中のリンクの押せる広さ・数の表の右の余白 */
+dl.reji-hyo.kawaru dt { font-size: 16px; color: var(--sumi); }
+dl.reji-hyo.kawaru dd { font-size: 15px; }
+table.kazu.maru th:not(:first-child), table.kazu.maru td:not(:first-child) { text-align: center; width: 17%; }
+table.yaku { border-collapse: collapse; width: 100%; }
+table.yaku th, table.yaku td { padding: 10px 12px; border-bottom: 1px solid var(--sen); text-align: left; vertical-align: top; font-size: 15px; line-height: 1.6; }
+table.yaku thead th { color: var(--sub); font-size: 13px; background: var(--ji); }
+table.yaku tr:last-child td { border-bottom: 0; }
+table.yaku td:first-child, table.yaku th:first-child { width: 54%; }
+.hyo-waku + dl.reji-hyo { margin-top: 24px; }
+main p a:not(.btn):not(.ya), main dd a { padding: 15px 0; }
+ol.dan li p { margin: 0 0 6px; }
+ol.dan li p:last-child, dl.reji-hyo dd p:last-child { margin-bottom: 0; }
+dl.reji-hyo dd p { margin: 0 0 8px; }
+.hajime .reji.sub { margin-top: 14px; }
+@media (max-width: 480px) { table.kazu:not(.maru) th:not(:first-child):not(:last-child), table.kazu:not(.maru) td:not(:first-child):not(:last-child) { padding-left: 2px; padding-right: 2px; } }
