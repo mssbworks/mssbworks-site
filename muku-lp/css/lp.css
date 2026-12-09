@@ -3,7 +3,7 @@
 .hajime .btn { margin-top: 4px; }
 .hajime .ato { margin: 12px 0 0; }
 .hajime-e .waku::before { content: none; }
-table.kazu.maru th small { display: block; font-size: 11px; }
+table.kazu.maru th small { display: block; font-size: 12px; }
 
 /* 文と写しを並べる段 */
 .futatsu { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 20px 0 8px; align-items: start; }
