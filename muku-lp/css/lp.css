@@ -35,17 +35,21 @@ p { margin: 0 0 12px; }
 /* 1画面目 */
 .hajime { display: grid; gap: 36px; padding-top: 40px; padding-bottom: 56px; }
 .muke { font-size: 13px; color: var(--sub); margin-bottom: 18px; }
-.hajime h1 { font-size: 36px; line-height: 1.3; letter-spacing: -.01em; margin-bottom: 20px; }
+.hajime h1 { font-size: clamp(30px, 9.4vw, 36px); line-height: 1.3; letter-spacing: -.01em; margin-bottom: 20px; }
 .hajime h1 span { display: block; }
 .setsumei { font-size: 16px; color: var(--sub); }
 .mitsu { list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0; margin: 4px 0 28px; padding: 0; font-size: 14px; }
 .mitsu li { padding: 0 14px; border-left: 1px solid var(--sen2); }
 .mitsu li:first-child { padding-left: 0; border-left: 0; }
 .mitsu b { font-family: var(--latin), var(--font); font-size: 18px; margin-right: 1px; }
+.mitsu li:first-child b { font-size: 40px; line-height: 1; letter-spacing: -.02em; }
 .hajime-e { display: flex; justify-content: center; }
 .tate { position: relative; width: 100%; max-width: 380px; aspect-ratio: 1 / 1; border-radius: 26px; overflow: hidden; background: #fff; box-shadow: 0 24px 60px -20px rgba(36,34,30,.35), 0 0 0 1px var(--sen2); }
 .tate video { width: 100%; height: 100%; object-fit: cover; }
-.tomeru-e { position: absolute; right: 10px; bottom: 10px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(36,34,30,.55); color: #fff; font-size: 12px; cursor: pointer; }
+.tomeru-e { position: absolute; right: 6px; bottom: 6px; width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; }
+.tomeru-e::before { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: rgba(36,34,30,.5); }
+.tomeru-e::after { content: ""; position: absolute; left: 18px; top: 17px; width: 3px; height: 10px; border-left: 3px solid #fff; border-right: 3px solid #fff; width: 2px; }
+.tomete .tomeru-e::after { left: 19px; top: 16px; width: 0; height: 0; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #fff; }
 @media (min-width: 900px) {
   .hajime { grid-template-columns: 1fr 460px; align-items: center; min-height: calc(100vh - 52px); max-height: 880px; padding-top: 24px; padding-bottom: 24px; }
   .hajime h1 { font-size: 68px; line-height: 1.2; letter-spacing: -.02em; }
@@ -121,28 +125,21 @@ table.ryokin { border-collapse: separate; border-spacing: 0; width: 100%; font-s
 table.ryokin th, table.ryokin td { padding: 10px 3px; border-bottom: 1px solid var(--sen); text-align: center; vertical-align: middle; }
 table.ryokin thead th { vertical-align: bottom; padding: 14px 6px 16px; border-bottom: 2px solid var(--sumi); }
 table.ryokin thead .me { width: 30%; }
-table.ryokin .na { display: block; white-space: nowrap; font-size: 10px; letter-spacing: -.04em; font-weight: 700; margin-bottom: 2px; }
+table.ryokin .na { display: block; white-space: nowrap; font-size: 12px; letter-spacing: -.04em; font-weight: 700; margin-bottom: 2px; }
 table.ryokin .en { display: block; font-family: var(--latin), var(--font); font-size: 15px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; }
-table.ryokin .en small { display: block; font-family: var(--font); font-size: 10px; font-weight: 400; color: var(--sub); }
+table.ryokin .en small { display: block; font-family: var(--font); font-size: 12px; font-weight: 400; color: var(--sub); }
 table.ryokin tbody th { text-align: left; font-weight: 400; line-height: 1.45; }
 table.ryokin td { color: var(--midori); }
-table.ryokin td small { color: var(--sumi); font-size: 10px; letter-spacing: -.03em; line-height: 1.3; display: block; }
+table.ryokin td small { color: var(--sumi); font-size: 12px; letter-spacing: -.03em; line-height: 1.3; display: block; }
 table.ryokin tr.kubun th { font-size: 12px; color: var(--sub); font-weight: 700; padding-top: 22px; background: transparent; border-bottom: 1px solid var(--sen2); }
 table.ryokin .osu { background: var(--midori-usu); }
 table.ryokin thead th.osu { border-radius: 14px 14px 0 0; position: relative; }
-.osu-fuda { display: inline-block; white-space: nowrap; font-size: 10px; color: #fff; background: var(--midori); padding: 1px 6px; border-radius: 999px; margin-bottom: 6px; }
+.osu-fuda { display: inline-block; white-space: nowrap; font-size: 12px; color: #fff; background: var(--midori); padding: 1px 6px; border-radius: 999px; margin-bottom: 6px; }
 table.ryokin td.osu.nashi, table.ryokin td.nashi { color: var(--sen2); }
 @media (min-width: 900px) { table.ryokin { font-size: 15px; } table.ryokin thead .me { width: 32%; } table.ryokin .en { font-size: 30px; } table.ryokin .en small { display: inline; font-size: 12px; margin-left: 2px; } table.ryokin .na { font-size: 15px; letter-spacing: 0; } table.ryokin td small { font-size: 13px; } }
 
 /* 流れ */
-ol.nagare { list-style: none; margin: 16px 0 28px; padding: 0; display: grid; gap: 10px; max-width: 640px; }
-ol.nagare li { display: flex; align-items: center; gap: 14px; font-size: 16px; }
-ol.nagare span { flex: none; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--sumi); display: grid; place-items: center; font-family: var(--latin); font-size: 14px; }
-@media (min-width: 900px) { ol.nagare { grid-template-columns: repeat(3, 1fr); max-width: none; } }
-
 /* 数字の扱い・会社 */
-ul.ten { margin: 12px 0 0; padding-left: 1.2em; max-width: 720px; font-size: 15px; }
-ul.ten li { margin-bottom: 8px; }
 dl.kaisha { display: grid; grid-template-columns: 1fr; margin: 16px 0; font-size: 15px; max-width: 720px; }
 dl.kaisha dt { font-size: 12px; color: var(--sub); margin-top: 12px; }
 dl.kaisha dd { margin: 0; }
@@ -162,7 +159,6 @@ footer a { display: inline-block; padding: 12px 0; }
 ul.sen { list-style: none; margin: 12px 0 0; padding: 0; max-width: 760px; font-size: 15px; }
 ul.sen li { padding: 12px 0; border-bottom: 1px solid var(--sen); }
 ul.sen li:first-child { border-top: 1px solid var(--sen); }
-.ya { padding: 12px 0; }
 dl.kaisha a { display: inline-block; padding: 10px 0; }
 
 /* 料金の表：スマホは行の名前を1行にして、その下に4つ */
@@ -186,3 +182,8 @@ dl.kaisha a { display: inline-block; padding: 10px 0; }
 table.ryokin thead th.osu { position: relative; }
 .osu-fuda { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); margin: 0; }
 table.ryokin thead th { padding-top: 22px; }
+
+@media (max-width: 759px) {
+  table.ryokin thead { position: sticky; top: 52px; z-index: 2; background: var(--ji); box-shadow: 0 1px 0 var(--sen2); }
+  table.ryokin thead th.osu { background: var(--midori-usu); }
+}
