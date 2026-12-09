@@ -18,3 +18,13 @@ table.kazu.maru td:first-child small { display: block; color: var(--sub); font-s
 table.kazu.maru td:first-child { white-space: normal !important; }
 .shimai p { margin: 12px 0 0; }
 section.setsu h3 + .futatsu { margin-top: 8px; }
+
+/* 育てるの4つの段 */
+ol.yon-dan { list-style: none; margin: 8px 0 24px; padding: 0; counter-reset: yd; display: grid; gap: 28px; }
+ol.yon-dan > li { counter-increment: yd; border-top: 1px solid var(--sen); padding-top: 16px; }
+ol.yon-dan h3 { margin: 0 0 8px; font-size: 18px; display: flex; gap: 10px; align-items: baseline; }
+ol.yon-dan h3::before { content: counter(yd); font-family: var(--latin); font-size: 22px; color: var(--midori); }
+ol.yon-dan .waku { max-width: 330px; margin: 14px auto 8px; }
+ol.yon-dan p:last-child { margin-bottom: 0; }
+@media (min-width: 720px) { ol.yon-dan { grid-template-columns: 1fr 1fr; gap: 32px 40px; } ol.yon-dan .waku { margin-left: 0; } }
+section.setsu > .btn { margin-bottom: 8px; }
