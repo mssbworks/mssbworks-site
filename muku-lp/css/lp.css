@@ -2,7 +2,7 @@
 .hajime .muke { color: var(--sub); font-size: 14px; margin: 0 0 10px; }
 .hajime .btn { margin-top: 4px; }
 .hajime .ato { margin: 12px 0 0; }
-.hajime-e .waku::before { content: none; }
+.waku::before { content: none; }
 table.kazu.maru th small { display: block; font-size: 12px; }
 
 /* 文と写しを並べる段 */
@@ -17,3 +17,4 @@ section.setsu h3.hyo-dai { margin-top: 32px; }
 table.kazu.maru td:first-child small { display: block; color: var(--sub); font-size: 12px; line-height: 1.4; white-space: normal; }
 table.kazu.maru td:first-child { white-space: normal !important; }
 .shimai p { margin: 12px 0 0; }
+section.setsu h3 + .futatsu { margin-top: 8px; }
