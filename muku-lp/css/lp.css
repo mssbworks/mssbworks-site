@@ -187,3 +187,40 @@ table.ryokin thead th { padding-top: 22px; }
   table.ryokin thead { position: sticky; top: 52px; z-index: 2; background: var(--ji); box-shadow: 0 1px 0 var(--sen2); }
   table.ryokin thead th.osu { background: var(--kon-men); }
 }
+
+/* 機能の行：押すとその場で1〜2文が開き、「詳しく」でジャンルのページへ（12/11 渡部 A） */
+button.kinou { all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 32px; cursor: pointer; font: inherit; color: var(--sumi); }
+button.kinou::after { content: ""; flex: none; width: 7px; height: 7px; margin-right: 6px; border-right: 1.5px solid var(--sub); border-bottom: 1.5px solid var(--sub); transform: rotate(45deg) translate(-2px, -2px); transition: transform .2s var(--ease); }
+button.kinou[aria-expanded="true"]::after { transform: rotate(-135deg) translate(-2px, -2px); }
+button.kinou:focus-visible { outline: 2px solid var(--sumi); outline-offset: 2px; border-radius: 4px; }
+tr.hiraki[hidden] { display: none !important; }
+table.ryokin tr.hiraki td { text-align: left; padding: 0 3px 14px; }
+.hiraki-naka { background: var(--kon-men); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.7; }
+.hiraki-naka p { margin: 0 0 4px; }
+.hiraki-naka a { display: inline-block; padding: 8px 0 2px; font-weight: 700; text-decoration: none; }
+.hiraki-naka a::after { content: " ›"; }
+@media (max-width: 759px) {
+  table.ryokin tbody tr.hiraki { display: block; border-bottom: 0; }
+  table.ryokin tr.hiraki td { display: block; padding: 0 0 12px; }
+  table.ryokin tbody tr.aite { border-bottom: 0; }
+}
+@media (min-width: 900px) { .hiraki-naka { font-size: 15px; } }
+
+/* ジャンルのページ */
+.jan-mae { padding-top: 40px; }
+.jan-mae .modoru { display: inline-block; padding: 10px 0; font-size: 14px; text-decoration: none; color: var(--sub); }
+.jan-mae .modoru::before { content: "‹ "; }
+.jan-mae h1 { font-size: 30px; line-height: 1.3; margin: 8px 0 12px; }
+.jan-mae .ichi { font-size: 16px; max-width: 640px; }
+@media (min-width: 900px) { .jan-mae h1 { font-size: 44px; } }
+nav.jan-tabi { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 8px; }
+nav.jan-tabi a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--sen2); border-radius: 999px; font-size: 14px; text-decoration: none; }
+nav.jan-tabi a[aria-current="page"] { background: var(--sumi); border-color: var(--sumi); color: #fff; }
+.kinou-ko { padding: 40px 0 8px; border-bottom: 1px solid var(--sen); max-width: 760px; scroll-margin-top: 64px; }
+.kinou-ko h2 { font-size: 22px; line-height: 1.4; margin-bottom: 6px; }
+.kinou-ko .kara { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--sen2); margin-bottom: 12px; }
+.kinou-ko ul { margin: 0 0 12px; padding-left: 1.2em; }
+.kinou-ko li { margin-bottom: 4px; }
+.kinou-ko img { margin: 8px 0 16px; border: 1px solid var(--sen); border-radius: 14px; max-width: 360px; width: 100%; }
+.kinou-ko:target h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.jan-shime { padding: 56px 0 0; }

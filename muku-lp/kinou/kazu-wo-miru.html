@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>数字を見る｜muku の機能</title>
+<meta name="description" content="売上・原価・人件費から、月の損益（PL）までを1つのアプリで見ます。">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="icon" type="image/png" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/lp.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="haba">
+    <a class="wordmark" href="../">muku</a>
+    <nav><a href="../#ryokin">料金</a></nav>
+  </div>
+</header>
+
+<main class="haba">
+  <div class="jan-mae">
+    <a class="modoru" href="../#ryokin">料金の表</a>
+    <h1>数字を見る</h1>
+    <p class="ichi">売上・原価・人件費から、月の損益（PL）までを1つのアプリで見ます。</p>
+    <nav class="jan-tabi"><a href="kazu-wo-miru.html" aria-current="page">数字を見る</a><a href="kazu-wo-yomu.html">数字を読む力</a><a href="mise-wo-mawasu.html">店を回す</a><a href="ryori.html">料理</a><a href="okyaku.html">お客</a><a href="soudan.html">相談</a></nav>
+  </div>
+    <section class="kinou-ko" id="uriage">
+      <h2>売上と予算</h2>
+      <span class="kara">フリーから</span>
+      <p>レジの売上のファイルを入れると、日・週・月の売上が並びます。予算を組めば、予算との差も出ます。</p>
+      <ul><li>Airレジ・Airメイトの売上のファイル（CSV）を入れます。</li><li>フリーで見られるのは、今の月とその前の2か月です。ライトからは全部の月を見られます。</li><li>予算は月ごとに店が組みます。</li></ul>
+      <img src="../img/dash.webp" alt="" loading="lazy">
+    </section>
+    <section class="kinou-ko" id="genka">
+      <h2>原価</h2>
+      <span class="kara">ライトから</span>
+      <p>納品書を撮るか PDF で入れると、AI が読み取ります。月に1回、レシピと納品書から原価ブックを作ります。</p>
+      <ul><li>納品書は写真・PDF・インフォマートの CSV で入れられます。</li><li>原価ブックは、店が頼んだ時に作ります。毎日は作りません。</li><li>レシピに食材を当てておくと、品ごとの原価も出ます。</li></ul>
+      <img src="../img/genka.webp" alt="" loading="lazy">
+    </section>
+    <section class="kinou-ko" id="jinkenhi">
+      <h2>人件費</h2>
+      <span class="kara">ライトから</span>
+      <p>打刻と時給から、人件費を出します。</p>
+      <ul><li>締めた月は、給与の額に置き換えます。</li><li>人ごとの額は、給与を見る権限のある人だけが見られます。</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="pl">
+      <h2>PL（損益）</h2>
+      <span class="kara">ライトから</span>
+      <p>売上・原価・人件費に、家賃などの経費を足して、月の損益を出します。</p>
+      <ul><li>経費は6行で、店が打ちます。</li><li>月を締めるまでは見込み、締めたら確定として残ります。</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="shime">
+      <h2>月の締め</h2>
+      <span class="kara">ライトから</span>
+      <p>勤怠と時給、人件費、締めの3段で、月の数字を確定させます。オーナーが締めるか、任せた人が締めます。</p>
+      <ul><li>締めた月の数字は、あとから変わりません。</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="zenten">
+      <h2>全店の数字</h2>
+      <span class="kara">スタンダードから</span>
+      <p>2店以上ある会社で、全店の数字を1つの表で比べます。</p>
+      <ul><li>パソコンの画面で見ます。</li><li>見られるのは、2店以上に入っている人です。</li></ul>
+      
+    </section>
+  <div class="jan-shime">
+    <a class="btn" data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=kinou">1月1日のお知らせを受け取る</a>
+  </div>
+</main>
+
+<footer>
+  <div class="haba">
+    <a href="https://mssbworks.com/privacy/">プライバシー</a>
+    <a href="../#kaisha">連絡先</a>
+    <span>株式会社ｍｓｓｂ</span>
+  </div>
+</footer>
+<script>
+(function () {
+  var m = location.search.match(/[?&]src=([a-z0-9_-]{1,20})(?:&|$)/);
+  if (!m) return;
+  document.querySelectorAll("a[data-uketoru]").forEach(function (a) { a.href = a.href.replace(/src=[^&]*/, "src=" + m[1]); });
+})();
+</script>
+<script src="https://hello.mssbworks.com/heat.js" data-page="muku-lp-kazu-wo-miru" data-sp-max="760" defer></script>
+</body>
+</html>

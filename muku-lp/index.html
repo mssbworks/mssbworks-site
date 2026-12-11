@@ -130,29 +130,56 @@
           </tr>
         </thead>
         <tbody>
-          <tr class="kubun"><th colspan="5">フリーから</th></tr>
-          <tr><th>ホワイトボード・日報</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>シフト・打刻</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>売上と予算</th><td><small>直近3か月</small></td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>レシピ</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>数字を読む</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>振り返り</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>お店のこと</th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr class="kubun"><th colspan="5">ライトから</th></tr>
-          <tr><th>原価・人件費・PL</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>月の締め</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>レシピブック・声でレシピ</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>時給の表</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>LINE の会員証</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>Google の口コミ</th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
-          <tr class="kubun"><th colspan="5">スタンダードから</th></tr>
-          <tr><th>振り返りに AI が数字を添える</th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>成長の記録</th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
-          <tr><th>全店の数字</th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
-          <tr class="kubun"><th colspan="5">ビジネス</th></tr>
-          <tr><th>ムササビに相談（月1回）</th><td class="nashi">—</td><td class="nashi">—</td><td class="osu nashi">—</td><td>●</td></tr>
-          <tr class="kubun"><th colspan="5">回数</th></tr>
-          <tr><th>ask muku（AI）</th><td><small>お試し20回</small></td><td><small>月50回</small></td><td class="osu"><small>月150回</small></td><td><small>月150回</small></td></tr>
+          <tr class="kubun"><th colspan="5">数字を見る</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-uriage">売上と予算</button></th><td><small>直近3か月</small></td><td><small>●</small></td><td class="osu"><small>●</small></td><td><small>●</small></td></tr>
+          <tr class="hiraki" id="h-uriage" hidden><td colspan="5"><div class="hiraki-naka"><p>レジの売上のファイルを入れると、日・週・月の売上が並びます。予算を組めば、予算との差も出ます。</p><a href="kinou/kazu-wo-miru.html#uriage">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-genka">原価</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-genka" hidden><td colspan="5"><div class="hiraki-naka"><p>納品書を撮るか PDF で入れると、AI が読み取ります。月に1回、レシピと納品書から原価ブックを作ります。</p><a href="kinou/kazu-wo-miru.html#genka">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-jinkenhi">人件費</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-jinkenhi" hidden><td colspan="5"><div class="hiraki-naka"><p>打刻と時給から、人件費を出します。</p><a href="kinou/kazu-wo-miru.html#jinkenhi">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-pl">PL（損益）</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-pl" hidden><td colspan="5"><div class="hiraki-naka"><p>売上・原価・人件費に、家賃などの経費を足して、月の損益を出します。</p><a href="kinou/kazu-wo-miru.html#pl">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-shime">月の締め</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-shime" hidden><td colspan="5"><div class="hiraki-naka"><p>勤怠と時給、人件費、締めの3段で、月の数字を確定させます。オーナーが締めるか、任せた人が締めます。</p><a href="kinou/kazu-wo-miru.html#shime">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-zenten">全店の数字</button></th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-zenten" hidden><td colspan="5"><div class="hiraki-naka"><p>2店以上ある会社で、全店の数字を1つの表で比べます。</p><a href="kinou/kazu-wo-miru.html#zenten">詳しく</a></div></td></tr>
+          <tr class="kubun"><th colspan="5">数字を読む力</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-yomu">数字を読む</button></th><td><small>1日2問</small></td><td><small>1日5問</small></td><td class="osu"><small>1日5問</small></td><td><small>1日5問</small></td></tr>
+          <tr class="hiraki" id="h-yomu" hidden><td colspan="5"><div class="hiraki-naka"><p>自分の店の売上・原価・人件費から、3択の問いが毎日出ます。</p><a href="kinou/kazu-wo-yomu.html#yomu">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-ask">ask muku（AI）</button></th><td><small>お試し20回</small></td><td><small>月50回</small></td><td class="osu"><small>月150回</small></td><td><small>月150回</small></td></tr>
+          <tr class="hiraki" id="h-ask" hidden><td colspan="5"><div class="hiraki-naka"><p>お店の数字について、AI に言葉で聞けます。声でも聞けます。</p><a href="kinou/kazu-wo-yomu.html#ask">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-furikaeri">振り返り</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-furikaeri" hidden><td colspan="5"><div class="hiraki-naka"><p>週に1枚、やること・目標・結果を本人が書きます。目標の数字は muku が数えます。</p><a href="kinou/kazu-wo-yomu.html#furikaeri">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-kouho">数字の候補</button></th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-kouho" hidden><td colspan="5"><div class="hiraki-naka"><p>振り返りを書くとき、目標に使える数字の候補を AI が3つまで出します。</p><a href="kinou/kazu-wo-yomu.html#kouho">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-matome">振り返りのまとめ</button></th><td class="nashi">—</td><td class="nashi">—</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-matome" hidden><td colspan="5"><div class="hiraki-naka"><p>週ごと・3か月・半年で、その人の数字の動きを並べ直します。</p><a href="kinou/kazu-wo-yomu.html#matome">詳しく</a></div></td></tr>
+          <tr class="kubun"><th colspan="5">店を回す</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-whiteboard">ホワイトボード</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-whiteboard" hidden><td colspan="5"><div class="hiraki-naka"><p>1日1枚のボードに、店のみんなが書き込んで読みます。</p><a href="kinou/mise-wo-mawasu.html#whiteboard">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-nippo">日報</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-nippo" hidden><td colspan="5"><div class="hiraki-naka"><p>日報の頭に、その日の売上が出ます。天気・忙しさ・気づいたことを書き、ほかの人も書き足せます。</p><a href="kinou/mise-wo-mawasu.html#nippo">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-shift">シフト・打刻</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-shift" hidden><td colspan="5"><div class="hiraki-naka"><p>シフトは店長とオーナーが週ごとに組みます。打刻はお店の端末でします。</p><a href="kinou/mise-wo-mawasu.html#shift">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-jikyu">時給</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-jikyu" hidden><td colspan="5"><div class="hiraki-naka"><p>基本の時給に、できる仕事・役・働いた時間を足して時給を決める表です。</p><a href="kinou/mise-wo-mawasu.html#jikyu">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-misekoto">お店のこと</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-misekoto" hidden><td colspan="5"><div class="hiraki-naka"><p>店の考えや決まりを、節ごとに書いておきます。新しく入った人が読みます。</p><a href="kinou/mise-wo-mawasu.html#misekoto">詳しく</a></div></td></tr>
+          <tr class="kubun"><th colspan="5">料理</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-recipe">レシピ</button></th><td>●</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-recipe" hidden><td colspan="5"><div class="hiraki-naka"><p>写真・Excel・Word・PDF のレシピを入れると、AI がレシピ帳にまとめます。</p><a href="kinou/ryori.html#recipe">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-recipebook">レシピブック（声で足す）</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-recipebook" hidden><td colspan="5"><div class="hiraki-naka"><p>レシピ帳をもとに、厨房に置く本を PDF で作ります。作りながら話した言葉を、材料と作り方に組み直して足せます。</p><a href="kinou/ryori.html#recipebook">詳しく</a></div></td></tr>
+          <tr class="kubun"><th colspan="5">お客</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-line">LINE の会員証</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-line" hidden><td colspan="5"><div class="hiraki-naka"><p>お店の LINE 公式アカウントにつなぐと、友だち登録したお客さんに会員証ができます。会計の時に QR を読んで、来店の回数を数えます。</p><a href="kinou/okyaku.html#line">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-kuchikomi">Google の口コミ</button></th><td class="nashi">—</td><td>●</td><td class="osu">●</td><td>●</td></tr>
+          <tr class="hiraki" id="h-kuchikomi" hidden><td colspan="5"><div class="hiraki-naka"><p>Google の口コミを、まだ返していないものから並べます。返す文の下書きを AI が作ります。</p><a href="kinou/okyaku.html#kuchikomi">詳しく</a></div></td></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-riru">リール</button></th><td class="nashi">—</td><td><small>月1本</small></td><td class="osu"><small>月2本</small></td><td><small>月2本</small></td></tr>
+          <tr class="hiraki" id="h-riru" hidden><td colspan="5"><div class="hiraki-naka"><p>お店で撮った動画を入れると、インスタのリールの形（縦長の動画）に組みます。</p><a href="kinou/okyaku.html#riru">詳しく</a></div></td></tr>
+          <tr class="kubun"><th colspan="5">相談</th></tr>
+          <tr><th><button class="kinou" type="button" aria-expanded="false" aria-controls="h-soudan">ムササビに相談（月1回）</button></th><td class="nashi">—</td><td class="nashi">—</td><td class="osu nashi">—</td><td>●</td></tr>
+          <tr class="hiraki" id="h-soudan" hidden><td colspan="5"><div class="hiraki-naka"><p>月に1回、ムササビとオンラインで1時間話せます。</p><a href="kinou/soudan.html#soudan">詳しく</a></div></td></tr>
         </tbody>
       </table>
     </div>
@@ -241,6 +268,17 @@
   }
   btns.forEach(function (b) { b.addEventListener("click", function () { kirikae(!tometa); }); });
   if (shizuka) kirikae(true);
+
+  document.querySelectorAll("button.kinou").forEach(function (b) {
+    var h = document.getElementById(b.getAttribute("aria-controls"));
+    if (!h) return;
+    b.addEventListener("click", function () {
+      var aku = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", aku ? "true" : "false");
+      h.hidden = !aku;
+      b.closest("tr").classList.toggle("aite", aku);
+    });
+  });
 })();
 </script>
 <script src="https://hello.mssbworks.com/heat.js" data-page="muku-lp" data-sp-max="760" defer></script>
