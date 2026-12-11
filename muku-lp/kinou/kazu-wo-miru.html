@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>数字を見る｜muku の機能</title>
-<meta name="description" content="売上・原価・人件費から、月の損益（PL）までを1つのアプリで見ます。">
+<meta name="description" content="売上・原価・人件費・PL を、店長と料理長が自分のお店の数字として見るようになります。">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="apple-touch-icon" href="../img/icon-180.png">
 <link rel="icon" type="image/png" href="../img/icon-180.png">
@@ -26,49 +26,49 @@
   <div class="jan-mae">
     <a class="modoru" href="../#ryokin">料金の表</a>
     <h1>数字を見る</h1>
-    <p class="ichi">売上・原価・人件費から、月の損益（PL）までを1つのアプリで見ます。</p>
+    <p class="ichi">売上・原価・人件費・PL を、店長と料理長が自分のお店の数字として見るようになります。</p>
     <nav class="jan-tabi"><a href="kazu-wo-miru.html" aria-current="page">数字を見る</a><a href="kazu-wo-yomu.html">数字を読む力</a><a href="mise-wo-mawasu.html">店を回す</a><a href="ryori.html">料理</a><a href="okyaku.html">お客</a><a href="soudan.html">相談</a></nav>
   </div>
     <section class="kinou-ko" id="uriage">
       <h2>売上と予算</h2>
       <span class="kara">フリーから</span>
-      <p>レジの売上のファイルを入れると、日・週・月の売上が並びます。予算を組めば、予算との差も出ます。</p>
-      <ul><li>Airレジ・Airメイトの売上のファイル（CSV）を入れます。</li><li>フリーで見られるのは、今の月とその前の2か月です。ライトからは全部の月を見られます。</li><li>予算は月ごとに店が組みます。</li></ul>
+      <p>レジから出した売上のファイルをお店が入れると、月の売上ブック（Excel）を AI が作ります。予算はお店が組みます。</p>
+      <ul><li>Airレジ（Airメイト）の売上のファイル（CSV・ZIP）が読めます</li><li>でん票くん・ダイニーは、ライトから使えます</li><li>フリーで見られるのは直近3か月です</li></ul>
       <img src="../img/dash.webp" alt="" loading="lazy">
     </section>
     <section class="kinou-ko" id="genka">
       <h2>原価</h2>
       <span class="kara">ライトから</span>
-      <p>納品書を撮るか PDF で入れると、AI が読み取ります。月に1回、レシピと納品書から原価ブックを作ります。</p>
-      <ul><li>納品書は写真・PDF・インフォマートの CSV で入れられます。</li><li>原価ブックは、店が頼んだ時に作ります。毎日は作りません。</li><li>レシピに食材を当てておくと、品ごとの原価も出ます。</li></ul>
+      <p>原価率を、理論原価率と並べて見ます。料理長は原価とレシピを編集でき、店長も見られます。</p>
+      <ul><li>納品書は、写真か PDF で入れると AI が読みます（インフォマートは CSV・PDF）</li><li>月の原価ブックは、お店が頼んだ時に、レシピと納品書から AI が作ります</li><li>値上がりした食材の表と、原価率が動いた要因の表があります</li></ul>
       <img src="../img/genka.webp" alt="" loading="lazy">
     </section>
     <section class="kinou-ko" id="jinkenhi">
       <h2>人件費</h2>
       <span class="kara">ライトから</span>
-      <p>打刻と時給から、人件費を出します。</p>
-      <ul><li>締めた月は、給与の額に置き換えます。</li><li>人ごとの額は、給与を見る権限のある人だけが見られます。</li></ul>
+      <p>打刻と時給から、お店の人件費が出ます。</p>
+      <ul><li>人ごとの額が出るのは、給与を見られる人だけです</li></ul>
       
     </section>
     <section class="kinou-ko" id="pl">
       <h2>PL（損益）</h2>
       <span class="kara">ライトから</span>
-      <p>売上・原価・人件費に、家賃などの経費を足して、月の損益を出します。</p>
-      <ul><li>経費は6行で、店が打ちます。</li><li>月を締めるまでは見込み、締めたら確定として残ります。</li></ul>
+      <p>売上から原価と人件費を引き、経費も引いて、月の損益を出します。</p>
+      <ul><li>経費は、お店が打ちます</li><li>締めるまでは見込みで、締めると確定します</li></ul>
       
     </section>
     <section class="kinou-ko" id="shime">
       <h2>月の締め</h2>
       <span class="kara">ライトから</span>
-      <p>勤怠と時給、人件費、締めの3段で、月の数字を確定させます。オーナーが締めるか、任せた人が締めます。</p>
-      <ul><li>締めた月の数字は、あとから変わりません。</li></ul>
+      <p>「勤怠と時給」「人件費の総額」「締め」の順に進めて、月の数字を確定します。</p>
+      <ul><li>締めるのは、オーナーか、オーナーが任せた人です</li></ul>
       
     </section>
     <section class="kinou-ko" id="zenten">
       <h2>全店の数字</h2>
       <span class="kara">スタンダードから</span>
-      <p>2店以上ある会社で、全店の数字を1つの表で比べます。</p>
-      <ul><li>パソコンの画面で見ます。</li><li>見られるのは、2店以上に入っている人です。</li></ul>
+      <p>売上・予算との差・前年・客単価・人件費が、お店ごとに1行で並びます。2店以上に登録されている人が見ます。</p>
+      <ul><li>昨日の売上と予算、平日と土日祝の1日平均も出ます</li><li>1週間の棒グラフに、予算か前年の線が重なります</li><li>パソコンの画面で見ます</li></ul>
       
     </section>
   <div class="jan-shime">
