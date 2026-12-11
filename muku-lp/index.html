@@ -223,6 +223,8 @@
   </div>
 </footer>
 
+<div class="shita" aria-hidden="true"><a class="btn" data-rondo-cta data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=lp" tabindex="-1">1月1日のお知らせを受け取る</a></div>
+
 <script>
 (function () {
   var m = location.search.match(/[?&]src=([a-z0-9_-]{1,20})(?:&|$)/);
@@ -281,5 +283,22 @@
 })();
 </script>
 <script src="https://hello.mssbworks.com/heat.js" data-page="muku-lp" data-sp-max="760" defer></script>
+<script>
+(function () {
+  var bar = document.querySelector(".shita");
+  var ue = document.querySelectorAll("a[data-uketoru]");
+  if (!bar || ue.length < 3 || !("IntersectionObserver" in window)) return;
+  var mie = [false, false];
+  function kae() {
+    var deru = !mie[0] && !mie[1];
+    bar.classList.toggle("deta", deru);
+    bar.setAttribute("aria-hidden", deru ? "false" : "true");
+    bar.querySelector("a").tabIndex = deru ? 0 : -1;
+  }
+  [ue[0], ue[1]].forEach(function (a, i) {
+    new IntersectionObserver(function (es) { mie[i] = es[0].isIntersecting; kae(); }).observe(a);
+  });
+})();
+</script>
 </body>
 </html>
