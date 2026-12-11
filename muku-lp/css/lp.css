@@ -1,7 +1,7 @@
 /* muku のページ（CM の受け皿）。12/9 作り直し：大きな見出し・動く画面・料金の表 */
 :root {
   --ji: #FFFFFF; --men: #FFFFFF; --sumi: #24221E; --sub: #6E6A60; --kon-men: #F2EFE6;
-  --sen: #E6E3D6; --sen2: #D5D1C1; --midori: #2E6E4E;
+  --sen: #E6E3D6; --sen2: #D5D1C1;
   --font: "BIZ UDPGothic", "BIZ UDPゴシック", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --latin: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -58,12 +58,12 @@ p { margin: 0 0 12px; }
 }
 
 /* 出てくる動き */
-.de { opacity: 0; transform: translateY(14px); animation: deru .9s var(--ease) forwards; }
-.hajime h1 .de:nth-child(2) { animation-delay: .15s; }
-.setsumei.de { animation-delay: .35s; }
-.mitsu.de { animation-delay: .45s; }
-.btn.de { animation-delay: .55s; }
-.hajime-e.de { transform: translateY(40px); animation-duration: 1.2s; animation-delay: .75s; }
+.de { opacity: 0; transform: translateY(12px); animation: deru .6s var(--ease) forwards; }
+.hajime h1 .de:nth-child(2) { animation-delay: .08s; }
+.setsumei.de { animation-delay: .2s; }
+.mitsu.de { animation-delay: .26s; }
+.btn.de { animation-delay: .3s; }
+.hajime-e.de { transform: translateY(32px); animation-duration: .9s; animation-delay: .5s; }
 @keyframes deru { to { opacity: 1; transform: none; } }
 
 /* 4つのステップ */
@@ -71,8 +71,8 @@ p { margin: 0 0 12px; }
 .sodateru h2 { font-size: 28px; line-height: 1.35; margin-bottom: 40px; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 56px; }
 .step { display: grid; gap: 20px; }
-.step-ji, .gamen { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
-.step .gamen { transition-delay: .12s; }
+.step-ji, .gamen { opacity: 0; transform: translateY(16px); transition: opacity .5s var(--ease), transform .5s var(--ease); }
+.step .gamen { transition-delay: .08s; }
 .step.mieta .step-ji, .step.mieta .gamen { opacity: 1; transform: none; }
 .ban { display: block; font-family: var(--latin); font-size: 44px; line-height: 1; color: var(--sumi); margin-bottom: 12px; letter-spacing: -.02em; }
 .step h3 { font-size: 22px; line-height: 1.4; margin-bottom: 10px; }
@@ -81,7 +81,7 @@ p { margin: 0 0 12px; }
 .gamen { margin: 0; width: 100%; max-width: 340px; justify-self: center; border-radius: 20px; overflow: hidden; background: var(--ji); box-shadow: 0 18px 44px -22px rgba(36,34,30,.4), 0 0 0 1px var(--sen); }
 .gamen video { width: 100%; aspect-ratio: 600 / 589; object-fit: cover; }
 .mihon-chu { font-size: 12px; color: var(--sub); margin: 40px 0 8px; }
-.tomeru { appearance: none; border: 1px solid var(--sen2); background: transparent; color: var(--sub); font: inherit; font-size: 13px; min-height: 44px; padding: 0 16px; border-radius: 999px; cursor: pointer; }
+.tomeru { appearance: none; border: 1px solid #8A8578; background: transparent; color: var(--sub); font: inherit; font-size: 13px; min-height: 44px; padding: 0 16px; border-radius: 999px; cursor: pointer; }
 @media (min-width: 900px) {
   .sodateru { padding: 112px 0 72px; }
   .sodateru h2 { font-size: 44px; margin-bottom: 72px; }
@@ -108,7 +108,7 @@ table.maru thead th { font-size: 13px; color: var(--sub); font-weight: 400; }
 table.maru tbody th { text-align: left; font-weight: 700; white-space: nowrap; }
 table.maru small { display: block; font-size: 12px; font-weight: 400; color: var(--sub); }
 table.maru td { color: var(--sumi); }
-td.nashi, table.maru td.nashi { color: var(--sen2); }
+td.nashi, table.maru td.nashi { color: #8A8578; }
 
 /* POSレジ */
 ul.reji { list-style: none; margin: 16px 0 0; padding: 0; max-width: 640px; }
@@ -135,7 +135,7 @@ table.ryokin tr.kubun th { font-size: 12px; color: var(--sub); font-weight: 700;
 table.ryokin .osu { background: var(--kon-men); }
 table.ryokin thead th.osu { border-radius: 14px 14px 0 0; position: relative; }
 .osu-fuda { display: inline-block; white-space: nowrap; font-size: 12px; color: #fff; background: var(--sumi); padding: 1px 6px; border-radius: 999px; margin-bottom: 6px; }
-table.ryokin td.osu.nashi, table.ryokin td.nashi { color: var(--sen2); }
+table.ryokin td.osu.nashi, table.ryokin td.nashi { color: #8A8578; }
 @media (min-width: 900px) { table.ryokin { font-size: 15px; } table.ryokin thead .me { width: 32%; } table.ryokin .en { font-size: 30px; } table.ryokin .en small { display: inline; font-size: 12px; margin-left: 2px; } table.ryokin .na { font-size: 15px; letter-spacing: 0; } table.ryokin td small { font-size: 13px; } }
 
 /* 流れ */

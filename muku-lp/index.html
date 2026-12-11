@@ -109,8 +109,7 @@
     <h2>POSレジは、今のまま</h2>
     <p>売上のファイルを入れるだけです。</p>
     <ul class="reji">
-      <li><b>Airレジ・Airメイト</b><span>フリーから</span></li>
-      <li><b>でん票くん・ダイニー</b><span>フリーから</span></li>
+      <li><b>Airレジ・Airメイト・でん票くん・ダイニー</b><span>フリーから</span></li>
       <li><b>そのほかの POSレジ</b><span>ファイルを1つ送れば、muku で読めるようにします</span></li>
     </ul>
   </section>
@@ -248,7 +247,7 @@
         if (e.isIntersecting) miseru(e.target);
         else { var w = e.target.querySelector("video"); if (w) w.pause(); }
       });
-    }, { threshold: 0.3 });
+    }, { threshold: 0.1 });
     steps.forEach(function (s) { io.observe(s); });
   } else {
     steps.forEach(miseru);
