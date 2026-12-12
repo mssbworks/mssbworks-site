@@ -25,6 +25,7 @@
   <div class="haba">
     <a class="wordmark" href="./">muku</a>
     <nav><a href="#sodateru">育てる</a><a href="#ryokin">料金</a><a href="#kaisha">会社</a></nav>
+    <a class="btn obi" data-rondo-cta data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=lp">お知らせを受け取る</a>
   </div>
 </header>
 
@@ -335,8 +336,8 @@
 <script>
 (function () {
   var bar = document.querySelector(".shita");
-  var ue = document.querySelectorAll("a[data-uketoru]");
-  if (!bar || ue.length < 3 || !("IntersectionObserver" in window)) return;
+  var ue = [document.querySelector(".hajime .btn"), document.querySelector("#nagare .btn")];
+  if (!bar || !ue[0] || !ue[1] || !("IntersectionObserver" in window)) return;
   var mie = [false, false];
   function kae() {
     var deru = !mie[0] && !mie[1];

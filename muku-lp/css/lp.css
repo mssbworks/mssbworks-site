@@ -24,6 +24,11 @@ p { margin: 0 0 12px; }
 .wordmark { display: inline-block; padding: 10px 0; font-family: var(--latin); font-size: 22px; letter-spacing: .04em; font-weight: 500; color: var(--sumi); text-decoration: none; }
 .top nav { display: flex; gap: 4px; }
 .top nav a { text-decoration: none; font-size: 14px; padding: 12px 10px; }
+.top .obi { display: none; }
+@media (min-width: 900px) {
+  .top nav { margin-left: auto; }
+  .top .obi { display: inline-flex; min-height: 36px; height: 36px; padding: 0 16px; font-size: 14px; margin-left: 12px; }
+}
 
 /* 押す物 */
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: var(--sumi); color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; transition: transform .2s var(--ease), background .2s; }
@@ -238,7 +243,7 @@ nav.jan-tabi a[aria-current="page"] { background: var(--sumi); border-color: var
 .zy-mida { font-size: 12px; color: var(--sub); margin: 0 0 8px; }
 .zentai ul, .zentai ol { list-style: none; margin: 0; padding: 0; }
 .zy-chip, .zy-hito { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-.zy-chip li, .zy-hito li { border: 1px solid var(--sen2); border-radius: 8px; padding: 8px 10px; font-size: 14px; line-height: 1.35; }
+.zy-chip li, .zy-hito li { border: 0; border-bottom: 1px solid var(--sen); border-radius: 0; padding: 8px 0; font-size: 14px; line-height: 1.35; }
 .zy-hito li { font-weight: 700; }
 .zy-hito small { display: block; font-size: 12px; font-weight: 400; color: var(--sub); }
 .zy-ya { width: 24px; height: 24px; justify-self: center; color: var(--sumi); transform: rotate(90deg); }
@@ -257,7 +262,11 @@ nav.jan-tabi a[aria-current="page"] { background: var(--sumi); border-color: var
   .zy-hako ul { grid-template-columns: 1fr; gap: 6px; font-size: 20px; }
   .zy-sodateru ol { font-size: 15px; }
   .zy-sodateru b { font-size: 26px; }
+  .zy-chip li, .zy-hito li { font-size: 16px; }
+  .zy-mida { font-size: 13px; }
 }
+#zentai { padding-bottom: 40px; }
+@media (min-width: 900px) { #zentai { padding-bottom: 56px; } }
 
 /* 6枚のカード：カード全体が kinou のページへのリンク */
 ul.kado { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
@@ -272,7 +281,7 @@ ul.kado span { font-size: 14px; line-height: 1.55; color: var(--sub); }
 
 /* 立場ごとの4枚 */
 ul.tachiba { list-style: none; margin: 16px 0 10px; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
-ul.tachiba > li { border: 1px solid var(--sen2); border-radius: 14px; padding: 16px 18px; }
+ul.tachiba > li { border: 0; border-top: 1px solid var(--sen); border-radius: 0; padding: 16px 0 4px; }
 ul.tachiba h3 { font-size: 18px; line-height: 1.4; margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
 ul.tachiba h3 small { font-size: 12px; font-weight: 400; color: var(--sub); }
 .tc-suuji { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
@@ -280,7 +289,7 @@ ul.tachiba h3 small { font-size: 12px; font-weight: 400; color: var(--sub); }
 .tc-suru { list-style: none; margin: 0; padding: 10px 0 0; border-top: 1px solid var(--sen); font-size: 14px; line-height: 1.6; }
 .tc-suru li + li { margin-top: 2px; }
 @media (min-width: 760px) { ul.tachiba { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) { ul.tachiba { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1000px) { ul.tachiba { grid-template-columns: repeat(4, 1fr); gap: 28px; } }
 
 /* よくある質問：問いを押すと答えが開く */
 .faq { max-width: 760px; margin-top: 8px; border-top: 1px solid var(--sen); }
@@ -291,6 +300,6 @@ ul.tachiba h3 small { font-size: 12px; font-weight: 400; color: var(--sub); }
 .faq details[open] summary::after { content: "－"; }
 .faq summary:focus-visible { outline: 2px solid var(--sumi); outline-offset: 2px; border-radius: 4px; }
 .faq details p { margin: 0; padding: 0 2px 18px; font-size: 15px; }
-.faq details p a { display: inline-block; padding: 4px 0; }
+.faq details p a { display: inline-block; padding: 10px 0; }
 
 dl.kaisha dd small { display: block; font-size: 13px; color: var(--sub); }
