@@ -40,15 +40,28 @@
     </div>
     <div class="hajime-e de">
       <div class="tate">
-        <video src="mov/hero.mp4" poster="mov/hero.jpg" autoplay muted loop playsinline aria-label="スタッフ・料理長・店長・経営者の4台のスマホに、同じお店のダッシュボードが出る"></video>
+        <video src="mov/hero.mp4" poster="mov/hero.jpg" autoplay muted loop playsinline aria-label="店長と料理長の2台のスマホに、同じお店の原価の画面が出る"></video>
         <button class="tomeru-e" type="button" aria-label="動きを止める"></button>
       </div>
     </div>
   </section>
 
+  <section class="setsu haba" id="osusume" data-sec="osusume">
+    <h2>こんな会社・お店に<br class="sp">おすすめ</h2>
+    <ul class="osusume">
+      <li><span class="fuda">経営者・本部</span><p>数字の読み方を、どう教えればいいか分からない</p><small>フリーから</small></li>
+      <li><span class="fuda">経営者・本部</span><p>現場の細かい取り組みを知りたい</p><small>フリーから</small></li>
+      <li><span class="fuda">エリアマネージャー</span><p>お店を回る前に、店長が今週決めたことを読んでおきたい</p><small>フリーから</small></li>
+      <li><span class="fuda">店長</span><p>「今月どうする？」と聞かれて、「がんばります」<span class="nw">としか返せない</span></p><small>フリーから</small></li>
+      <li><span class="fuda">料理長</span><p>原価率が上がっても、どこを直すかを<span class="nw">決められない</span></p><small>ライトから</small></li>
+      <li><span class="fuda">スタッフ</span><p>お店が今月何を目標にしているのかを知らない</p><small>フリーから</small></li>
+      <li><span class="fuda">全員</span><p>数字の話が、本部と現場でかみ合わない</p><small>フリーから</small></li>
+    </ul>
+  </section>
+
   <section class="setsu haba" id="zentai" data-sec="zentai">
     <h2>muku の全体像</h2>
-    <div class="zentai" role="img" aria-label="お店が入れた売上のファイル・納品書・打刻と時給・経費が、売上・原価・人件費・PL になり、経営者・本部・店長・料理長・スタッフのみんなが見る。その数字を、見る・問いに答える・AI に聞く・振り返る、の4つのステップで使う。">
+    <div class="zentai" role="img" aria-label="お店が入れた売上のファイル・納品書・打刻と時給・経費が、売上・原価・人件費・PL になり、経営者・本部・店長・料理長・スタッフのみんなが見る（スタッフは売上と原価まで）。その数字を、見る・問いに答える・AI に聞く・振り返る、の4つのステップで使う。">
       <div class="zy-naka" aria-hidden="true">
         <div class="zy-retsu">
           <p class="zy-mida">お店が入れる</p>
@@ -62,7 +75,7 @@
         <svg class="zy-ya" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16M14 6.5 19.5 12 14 17.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
         <div class="zy-retsu">
           <p class="zy-mida">みんなが見る</p>
-          <ul class="zy-hito"><li>経営者・本部</li><li>店長</li><li>料理長</li><li>スタッフ</li></ul>
+          <ul class="zy-hito"><li>経営者・本部</li><li>店長</li><li>料理長</li><li>スタッフ<small>売上・原価</small></li></ul>
         </div>
       </div>
       <div class="zy-sodateru" aria-hidden="true">
@@ -81,7 +94,7 @@
           <div class="step-ji">
             <span class="ban">01</span>
             <h3>お店の数字を、自分のスマホで見る</h3>
-            <p>売上・原価・人件費・PL を、経営者や本部と同じ画面で。</p>
+            <p>売上・原価・人件費・PL を、経営者や本部と<span class="nw">同じ画面で。</span></p>
           </div>
           <figure class="gamen"><video data-src="mov/s1.mp4" poster="mov/s1.jpg" muted loop playsinline aria-label="原価の画面。実際の原価率 29.0%、理論原価率 26.9%、理論との差 +2.1pt、前月比 +0.8pt"></video></figure>
         </li>
@@ -116,19 +129,6 @@
     </div>
   </section>
 
-  <section class="setsu haba" id="osusume" data-sec="osusume">
-    <h2>こんな会社・お店に<br class="sp">おすすめ</h2>
-    <ul class="osusume">
-      <li><span class="fuda">経営者・本部</span><p>数字の読み方を、どう教えればいいか分からない</p><small>フリーから</small></li>
-      <li><span class="fuda">経営者・本部</span><p>現場の細かい取り組みを知りたい</p><small>フリーから</small></li>
-      <li><span class="fuda">エリアマネージャー</span><p>お店を回る前に、店長が今週決めたことを読んでおきたい</p><small>フリーから</small></li>
-      <li><span class="fuda">店長</span><p>「今月どうする？」と聞かれて、「がんばります」としか返せない</p><small>フリーから</small></li>
-      <li><span class="fuda">料理長</span><p>原価率が上がっても、どこを直すかを決められない</p><small>ライトから</small></li>
-      <li><span class="fuda">スタッフ</span><p>お店が今月何を目標にしているのかを知らない</p><small>フリーから</small></li>
-      <li><span class="fuda">全員</span><p>数字の話が、本部と現場でかみ合わない</p><small>フリーから</small></li>
-    </ul>
-  </section>
-
   <section class="setsu haba" id="kinou" data-sec="kinou">
     <h2>22の機能</h2>
     <ul class="kado">
@@ -147,7 +147,7 @@
     <div class="hyo-waku">
       <table class="miseru">
         <tbody>
-          <tr><th><span>経営者・本部</span>／<span>店長</span>／<span>料理長</span></th><td>売上・原価・人件費・PL</td></tr>
+          <tr><th><span>経営者・本部／</span><span>店長／</span><span>料理長</span></th><td>売上・原価・人件費・PL</td></tr>
           <tr><th>スタッフ</th><td>売上・原価</td></tr>
         </tbody>
       </table>
@@ -239,12 +239,12 @@
     <h2>よくある質問</h2>
     <div class="faq">
       <details><summary>何人まで使えますか？</summary><p>何人でも使えます。料金は1店あたりで、お店の人も本部の人も、人数では変わりません。</p></details>
-      <details><summary>フリーはいつまで使えますか？</summary><p>期限はありません。カードの登録も要りません。ask muku のお試し20回だけ、始めた日から30日の間です。</p></details>
+      <details><summary>フリーはいつまで使えますか？</summary><p>期限はありません。カードの登録も要りません。<span class="nw">ask muku</span> のお試し20回だけ、始めた日から<span class="nw">30日の間です。</span></p></details>
       <details><summary>アプリを入れる必要はありますか？</summary><p>ありません。スマホやパソコンのブラウザで開いて使います。</p></details>
-      <details><summary>AI の答えは合っていますか？</summary><p>AI は間違うことがあります。ask muku が答えに使うのは、聞いた人が見られる数字と売上ブックだけです。</p></details>
+      <details><summary>AI の答えは合っていますか？</summary><p>AI は間違うことがあります。<span class="nw">ask muku</span> が<span class="nw">答えに使うのは、</span>聞いた人が見られる数字と<span class="nw">売上ブックだけです。</span></p></details>
       <details><summary>問い合わせはどこにすればいいですか？</summary><p>メールで受け付けています。<a href="mailto:muku@mssbworks.com">muku@mssbworks.com</a></p></details>
       <details><summary>本部がない会社でも使えますか？</summary><p>使えます。1店から、フリー（0円）で始められます。</p></details>
-      <details><summary>本部の人やエリアマネージャーも入れますか？</summary><p>入れます。役職は、足すことも名前を変えることもできます。2店以上に登録された方は、全店の数字をパソコンで見られます（スタンダードから）。</p></details>
+      <details><summary><span>本部の人や<span class="nw">エリアマネージャーも</span><span class="nw">入れますか？</span></span></summary><p>入れます。役職は、足すことも名前を変えることも<span class="nw">できます。</span>2店以上に登録された方は、全店の数字を<span class="nw">パソコンで</span>見られます（スタンダードから）。</p></details>
       <details><summary>運営会社はどこですか？</summary><p>株式会社ｍｓｓｂ（ムササビ）です。</p></details>
     </div>
   </section>
@@ -271,9 +271,9 @@
     <dl class="kaisha">
       <dt>会社名</dt><dd>株式会社ｍｓｓｂ（ムササビ）</dd>
       <dt>代表者</dt><dd>代表取締役　渡部龍哉</dd>
-      <dt>所在地</dt><dd>〒151-0051 東京都渋谷区千駄ヶ谷3-6-5 司マンション302</dd>
+      <dt>所在地</dt><dd>〒151-0051 東京都渋谷区<span class="nw">千駄ヶ谷3-6-5</span> <span class="nw">司マンション302</span></dd>
       <dt>設立</dt><dd>2023年4月6日</dd>
-      <dt>事業内容</dt><dd>飲食店のコンサルティング<small>（商品開発／オペレーション設計／購買・食材開拓／HR Design／経営と現場の翻訳）</small></dd>
+      <dt>事業内容</dt><dd>飲食店のコンサルティング<small>（商品開発／オペレーション設計／購買・食材開拓／<span class="nw">HR Design</span>／経営と現場の翻訳）</small></dd>
       <dt>適格請求書の登録番号</dt><dd>T3011001153717</dd>
       <dt>連絡先</dt><dd><a href="mailto:muku@mssbworks.com">muku@mssbworks.com</a></dd>
     </dl>

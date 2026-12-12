@@ -310,3 +310,6 @@ ul.osusume p { grid-column: 1 / -1; grid-row: 2; margin: 0; font-size: 16px; lin
 .faq details p a { display: inline-block; padding: 10px 0; }
 
 dl.kaisha dd small { display: block; font-size: 13px; color: var(--sub); }
+
+/* 語の途中で折り返さない */
+.nw { white-space: nowrap; }
