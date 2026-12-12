@@ -279,17 +279,24 @@ ul.kado span { font-size: 14px; line-height: 1.55; color: var(--sub); }
 @media (min-width: 620px) { ul.kado { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { ul.kado { grid-template-columns: repeat(3, 1fr); gap: 14px; } ul.kado a { padding: 22px 44px 22px 22px; } ul.kado b { font-size: 20px; } }
 
-/* 立場ごとの4枚 */
-ul.tachiba { list-style: none; margin: 16px 0 10px; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
-ul.tachiba > li { border: 0; border-top: 1px solid var(--sen); border-radius: 0; padding: 16px 0 4px; }
-ul.tachiba h3 { font-size: 18px; line-height: 1.4; margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
-ul.tachiba h3 small { font-size: 12px; font-weight: 400; color: var(--sub); }
-.tc-suuji { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
-.tc-suuji li { background: var(--kon-men); border-radius: 6px; padding: 2px 8px; font-size: 14px; font-weight: 700; }
-.tc-suru { list-style: none; margin: 0; padding: 10px 0 0; border-top: 1px solid var(--sen); font-size: 14px; line-height: 1.6; }
-.tc-suru li + li { margin-top: 2px; }
-@media (min-width: 760px) { ul.tachiba { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) { ul.tachiba { grid-template-columns: repeat(4, 1fr); gap: 28px; } }
+/* だれに、どの数字まで見せるか：2行の表（12/12 ji_honbu_b2） */
+table.miseru { width: 100%; max-width: 640px; border-collapse: collapse; font-size: 15px; border-top: 1px solid var(--sen); }
+table.miseru th, table.miseru td { padding: 14px 0; border-bottom: 1px solid var(--sen); text-align: left; vertical-align: top; line-height: 1.5; }
+table.miseru th { font-weight: 700; padding-right: 16px; }
+table.miseru th span, table.miseru td { white-space: nowrap; }
+
+/* こんな会社・お店におすすめ：札は線だけ */
+ul.osusume { list-style: none; margin: 16px 0 0; padding: 0; max-width: 760px; border-top: 1px solid var(--sen); }
+ul.osusume li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 12px; padding: 14px 0; border-bottom: 1px solid var(--sen); }
+ul.osusume .fuda { grid-column: 1; grid-row: 1; justify-self: start; font-size: 12px; font-weight: 700; line-height: 1.5; padding: 1px 10px; border: 1px solid var(--sen2); border-radius: 999px; white-space: nowrap; }
+ul.osusume small { grid-column: 2; grid-row: 1; font-size: 12px; color: var(--sub); white-space: nowrap; }
+ul.osusume p { grid-column: 1 / -1; grid-row: 2; margin: 0; font-size: 16px; line-height: 1.6; }
+@media (min-width: 760px) {
+  ul.osusume li { grid-template-columns: 152px 1fr auto; gap: 16px; align-items: baseline; }
+  ul.osusume .fuda, ul.osusume p, ul.osusume small { grid-row: 1; }
+  ul.osusume p { grid-column: 2; font-size: 17px; }
+  ul.osusume small { grid-column: 3; }
+}
 
 /* よくある質問：問いを押すと答えが開く */
 .faq { max-width: 760px; margin-top: 8px; border-top: 1px solid var(--sen); }
