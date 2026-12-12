@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>料理｜muku の機能</title>
+<meta name="description" content="写真やファイルで持っていたレシピが、お店のレシピ帳と PDF の本になります。">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="icon" type="image/png" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/lp.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="haba">
+    <a class="wordmark" href="../">muku</a>
+    <nav><a href="../#ryokin">料金</a></nav>
+  </div>
+</header>
+
+<main class="haba">
+  <div class="jan-mae">
+    <a class="modoru" href="../#ryokin">料金の表</a>
+    <h1>料理</h1>
+    <p class="ichi">写真やファイルで持っていたレシピが、<span class="nw">お店のレシピ帳と</span> PDF の本になります。</p>
+    <nav class="jan-tabi"><a href="kazu-wo-miru.html">数字を見る</a><a href="kazu-wo-yomu.html">数字を読む力</a><a href="mise-wo-mawasu.html">店を回す</a><a href="ryori.html" aria-current="page">料理</a><a href="okyaku.html">お客</a><a href="soudan.html">相談</a></nav>
+  </div>
+    <section class="kinou-ko" id="recipe">
+      <h2>レシピ</h2>
+      <span class="kara">フリーから</span>
+      <p>写真・Excel・Word・PDF のレシピとメニューを入れると、AI がレシピ帳を作ります。</p>
+      <ul><li>話しながら撮るレシピの動画も残せます</li><li>料理長はレシピを編集できます</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="recipebook">
+      <h2>レシピブック（声で足す）</h2>
+      <span class="kara">ライトから</span>
+      <p>レシピ帳から、AI が PDF の本を組みます。作りながら話した独り言を、AI が材料と作り方に組み直し、その人の試作として残します。</p>
+      <ul><li>試作をお店のレシピに載せるかは、レシピを編集できる人が決めます</li></ul>
+      
+    </section>
+  <div class="jan-shime">
+    <a class="btn" data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=kinou">1月1日のお知らせを受け取る</a>
+  </div>
+</main>
+
+<footer>
+  <div class="haba">
+    <a href="https://mssbworks.com/privacy/">プライバシー</a>
+    <a href="../#kaisha">連絡先</a>
+    <span>株式会社ｍｓｓｂ</span>
+  </div>
+</footer>
+<script>
+(function () {
+  var m = location.search.match(/[?&]src=([a-z0-9_-]{1,20})(?:&|$)/);
+  if (!m) return;
+  document.querySelectorAll("a[data-uketoru]").forEach(function (a) { a.href = a.href.replace(/src=[^&]*/, "src=" + m[1]); });
+})();
+</script>
+<script src="https://hello.mssbworks.com/heat.js" data-page="muku-lp-ryori" data-sp-max="760" defer></script>
+</body>
+</html>

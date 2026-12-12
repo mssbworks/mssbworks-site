@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>数字を読む力｜muku の機能</title>
+<meta name="description" content="店長も料理長も、今週やることと目標の数字を自分で決め、結果を見て次にやることを決めるようになります。">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="icon" type="image/png" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/lp.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="haba">
+    <a class="wordmark" href="../">muku</a>
+    <nav><a href="../#ryokin">料金</a></nav>
+  </div>
+</header>
+
+<main class="haba">
+  <div class="jan-mae">
+    <a class="modoru" href="../#ryokin">料金の表</a>
+    <h1>数字を読む力</h1>
+    <p class="ichi">店長も料理長も、今週やることと目標の数字を自分で決め、結果を見て次にやることを決めるようになります。</p>
+    <nav class="jan-tabi"><a href="kazu-wo-miru.html">数字を見る</a><a href="kazu-wo-yomu.html" aria-current="page">数字を読む力</a><a href="mise-wo-mawasu.html">店を回す</a><a href="ryori.html">料理</a><a href="okyaku.html">お客</a><a href="soudan.html">相談</a></nav>
+  </div>
+    <section class="kinou-ko" id="yomu">
+      <h2>数字を読む</h2>
+      <span class="kara">フリーから</span>
+      <p>売上・原価・PL など、その人が見られるお店の数字から、アプリが3択の問いを作ります。</p>
+      <ul><li>フリーは1日2問、ライトからは1日5問です</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="ask">
+      <h2>ask muku（AI）</h2>
+      <span class="kara">フリーから</span>
+      <p>数字で分からない所を、AI（Claude）に文字でも声でも聞けます。</p>
+      <ul><li>答えに使うのは、聞いた人が見られる数字と売上ブックだけです</li><li>回数は、お店ごとに数えます</li><li>フリーはお試し20回（始めた日から30日）、<span class="nw">ライトは月50回、</span>スタンダードからは<span class="nw">月150回です</span></li></ul>
+      <img src="../img/ask.webp" alt="" loading="lazy">
+    </section>
+    <section class="kinou-ko" id="furikaeri">
+      <h2>振り返り</h2>
+      <span class="kara">フリーから</span>
+      <p>週に1枚、本人がゴールを書き、今週やることと目標の数字を決めます。結果に◎○△×を付け、うまくいった理由か変える所を書いてから、次にやることを決めます。</p>
+      <ul><li>売上・客数・客単価・組単価・品の出数は、結果をアプリが数えます</li><li>AI は総評も点数も書きません</li><li>お店のみんな（経営者や本部も）が読めます。本人だけが読める欄もあります</li></ul>
+      
+    </section>
+    <section class="kinou-ko" id="kouho">
+      <h2>数字の候補</h2>
+      <span class="kara">スタンダードから</span>
+      <p>「今週やること」を書いたあとに本人が頼むと、AI がその文を読んで、目標に使う数字の種類（売上・客数など）を3つまで出します。どれにするか、いくつにするかは本人が決めます。</p>
+      
+      
+    </section>
+    <section class="kinou-ko" id="matome">
+      <h2>振り返りのまとめ</h2>
+      <span class="kara">スタンダードから</span>
+      <p>毎週の目標と結果の数字を、週ごと・3か月・半年で並べ直して、本人が見返せます。</p>
+      <ul><li>読めるのは本人・上長・経営者です</li></ul>
+      
+    </section>
+  <div class="jan-shime">
+    <a class="btn" data-uketoru href="https://hello.mssbworks.com/s/muku0101?src=kinou">1月1日のお知らせを受け取る</a>
+  </div>
+</main>
+
+<footer>
+  <div class="haba">
+    <a href="https://mssbworks.com/privacy/">プライバシー</a>
+    <a href="../#kaisha">連絡先</a>
+    <span>株式会社ｍｓｓｂ</span>
+  </div>
+</footer>
+<script>
+(function () {
+  var m = location.search.match(/[?&]src=([a-z0-9_-]{1,20})(?:&|$)/);
+  if (!m) return;
+  document.querySelectorAll("a[data-uketoru]").forEach(function (a) { a.href = a.href.replace(/src=[^&]*/, "src=" + m[1]); });
+})();
+</script>
+<script src="https://hello.mssbworks.com/heat.js" data-page="muku-lp-kazu-wo-yomu" data-sp-max="760" defer></script>
+</body>
+</html>
