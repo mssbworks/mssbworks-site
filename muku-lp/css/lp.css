@@ -231,3 +231,66 @@ nav.jan-tabi a[aria-current="page"] { background: var(--sumi); border-color: var
 .kinou-ko img { margin: 8px 0 16px; border: 1px solid var(--sen); border-radius: 14px; max-width: 360px; width: 100%; }
 .kinou-ko:target h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .jan-shime { padding: 56px 0 0; }
+
+/* 全体像の図（12/12。字は Fable の ji_c_1_1212） */
+.zentai { margin: 8px 0 10px; border: 1px solid var(--sen2); border-radius: 18px; padding: 20px 16px; }
+.zy-naka { display: grid; gap: 6px; }
+.zy-mida { font-size: 12px; color: var(--sub); margin: 0 0 8px; }
+.zentai ul, .zentai ol { list-style: none; margin: 0; padding: 0; }
+.zy-chip, .zy-hito { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.zy-chip li, .zy-hito li { border: 1px solid var(--sen2); border-radius: 8px; padding: 8px 10px; font-size: 14px; line-height: 1.35; }
+.zy-hito li { font-weight: 700; }
+.zy-hito small { display: block; font-size: 12px; font-weight: 400; color: var(--sub); }
+.zy-ya { width: 24px; height: 24px; justify-self: center; color: var(--sumi); transform: rotate(90deg); }
+.zy-hako { background: var(--sumi); color: #fff; border-radius: 12px; padding: 14px 16px; }
+.zy-hako .zy-mida { color: var(--sen2); }
+.zy-hako ul { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; font-weight: 700; font-size: 17px; }
+.zy-sodateru { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--sen); }
+.zy-sodateru ol { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 6px; text-align: center; font-size: 13px; line-height: 1.35; white-space: nowrap; }
+.zy-sodateru b { display: block; font-family: var(--latin); font-size: 20px; line-height: 1.1; margin-bottom: 4px; }
+@media (min-width: 760px) {
+  .zentai { padding: 28px 28px 24px; }
+  .zy-naka { grid-template-columns: 1.1fr 28px 1fr 28px 1.1fr; align-items: center; gap: 10px; }
+  .zy-ya { transform: none; }
+  .zy-chip, .zy-hito { grid-template-columns: 1fr; }
+  .zy-hako { padding: 18px 20px; }
+  .zy-hako ul { grid-template-columns: 1fr; gap: 6px; font-size: 20px; }
+  .zy-sodateru ol { font-size: 15px; }
+  .zy-sodateru b { font-size: 26px; }
+}
+
+/* 6枚のカード：カード全体が kinou のページへのリンク */
+ul.kado { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
+ul.kado a { display: grid; align-content: start; gap: 4px; position: relative; height: 100%; padding: 16px 40px 16px 18px; border: 1px solid var(--sen2); border-radius: 14px; text-decoration: none; transition: border-color .2s; }
+ul.kado a::after { content: "›"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 22px; line-height: 1; color: var(--sub); transition: transform .2s var(--ease); }
+ul.kado a:hover { border-color: var(--sumi); }
+ul.kado a:hover::after { transform: translate(3px, -50%); }
+ul.kado b { font-size: 18px; line-height: 1.4; }
+ul.kado span { font-size: 14px; line-height: 1.55; color: var(--sub); }
+@media (min-width: 620px) { ul.kado { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { ul.kado { grid-template-columns: repeat(3, 1fr); gap: 14px; } ul.kado a { padding: 22px 44px 22px 22px; } ul.kado b { font-size: 20px; } }
+
+/* 立場ごとの4枚 */
+ul.tachiba { list-style: none; margin: 16px 0 10px; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
+ul.tachiba > li { border: 1px solid var(--sen2); border-radius: 14px; padding: 16px 18px; }
+ul.tachiba h3 { font-size: 18px; line-height: 1.4; margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
+ul.tachiba h3 small { font-size: 12px; font-weight: 400; color: var(--sub); }
+.tc-suuji { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.tc-suuji li { background: var(--kon-men); border-radius: 6px; padding: 2px 8px; font-size: 14px; font-weight: 700; }
+.tc-suru { list-style: none; margin: 0; padding: 10px 0 0; border-top: 1px solid var(--sen); font-size: 14px; line-height: 1.6; }
+.tc-suru li + li { margin-top: 2px; }
+@media (min-width: 760px) { ul.tachiba { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) { ul.tachiba { grid-template-columns: repeat(4, 1fr); } }
+
+/* よくある質問：問いを押すと答えが開く */
+.faq { max-width: 760px; margin-top: 8px; border-top: 1px solid var(--sen); }
+.faq details { border-bottom: 1px solid var(--sen); }
+.faq summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 12px 2px; cursor: pointer; font-weight: 700; font-size: 16px; line-height: 1.5; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "＋"; flex: none; color: var(--sub); font-weight: 400; }
+.faq details[open] summary::after { content: "－"; }
+.faq summary:focus-visible { outline: 2px solid var(--sumi); outline-offset: 2px; border-radius: 4px; }
+.faq details p { margin: 0; padding: 0 2px 18px; font-size: 15px; }
+.faq details p a { display: inline-block; padding: 4px 0; }
+
+dl.kaisha dd small { display: block; font-size: 13px; color: var(--sub); }
