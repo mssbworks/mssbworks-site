@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ムク — mssbworks</title>
+  <link rel="canonical" href="https://mssbworks.com/muku/">
+  <meta name="description" content="Claudeにつないで使う、飲食店のための道具「ムク」です。月が締まったらレジのデータを渡すと、検算してから1冊のExcelにまとめ、気になるところをお店に問いかけます。対応はAirレジとでん票くん。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mssbworks">
+  <meta property="og:title" content="ムク — mssbworks">
+  <meta property="og:description" content="Claudeにつないで使う、飲食店のための道具「ムク」です。月が締まったらレジのデータを渡すと、検算してから1冊のExcelにまとめ、気になるところをお店に問いかけます。対応はAirレジとでん票くん。">
+  <meta property="og:url" content="https://mssbworks.com/muku/">
+  <meta property="og:image" content="https://mssbworks.com/img/og.png?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <link rel="apple-touch-icon-precomposed" sizes="512x512" href="../img/apple-touch-icon.png?v=12">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png?v=12">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .muku{ padding-block:var(--s5) var(--s6); }
+    .muku__title{
+      font-size:var(--fs-hero);
+      line-height:var(--lh-hero);
+      margin:0 0 var(--s3);
+    }
+    .muku__mark{
+      font-size:clamp(44px, 9vw, 76px);
+      margin:0 0 var(--s4);
+      font-family:"Helvetica Neue", Arial, sans-serif;
+      font-weight:400;
+    }
+    .muku__mark span{ display:block; line-height:1; }
+    .muku__wm{ font-size:1em;    font-weight:500; color:#2E6E4E; letter-spacing:.04em; }
+    .muku__l1{ font-size:.1125em; color:#243249; letter-spacing:.22em; margin-top:2.5em; }
+    .muku__l2{ font-size:.084em;  color:#6b7280; letter-spacing:.30em; margin-top:1.2em; }
+    .muku__body p{ margin:0 0 var(--s3); }
+    .muku__body p:last-child{ margin-bottom:0; }
+    .muku__rule{ border:0; border-top:1px solid var(--hair); margin:var(--s5) 0 var(--s4); }
+    .muku__sub{ font-size:var(--fs-lead); line-height:var(--lh-lead); margin:0 0 var(--s3); }
+    .muku__note{ font-size:var(--fs-small); color:var(--ink-soft); line-height:1.9; }
+    .muku__form{ margin:var(--s4) 0 var(--s3); max-width:24rem; }
+    .muku__link,
+    .muku__back{
+      display:inline-block;
+      font-size:var(--fs-small);
+      color:var(--ink-soft);
+      text-decoration:none;
+      border-bottom:1px solid var(--hair);
+      padding-bottom:.12em;
+    }
+    .muku__back{ margin-top:var(--s4); }
+    .muku__link:hover,
+    .muku__back:hover{ color:var(--ink); border-bottom-color:var(--ink-soft); }
+    .muku__video{ position:relative; aspect-ratio:16/9; margin:0 0 var(--s2); background:rgba(35,49,72,.06); }
+    .muku__video iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .muku__cap{ font-size:var(--fs-small); color:var(--ink-soft); line-height:1.9; margin:0 0 var(--s4); }
+    .muku__dl{ margin:0; }
+    .muku__dl div{ padding:var(--s2) 0; }
+    .muku__dl div + div{ border-top:1px solid var(--hair); }
+    .muku__dl div:first-child{ padding-top:0; }
+    .muku__body a, .muku__dl a{ color:inherit; text-decoration:none; border-bottom:1px solid var(--ink-soft); }
+    .muku__body a:hover, .muku__dl a:hover{ border-bottom-color:var(--ink); }
+    .muku__dl dt{ font-weight:600; margin:0 0 .3em; }
+    .muku__dl dt small{ font-weight:400; font-size:var(--fs-small); color:var(--ink-soft); margin-left:.8em; }
+    .muku__dl dd{ margin:0; }
+    .muku__buy{ display:flex; flex-wrap:wrap; gap:var(--s2); margin:var(--s3) 0 var(--s2); padding:0; list-style:none; }
+    .muku__buy a{
+      display:inline-block; min-width:9rem; text-align:center;
+      padding:.7em 1.4em; border:1px solid var(--ink); color:var(--ink);
+      text-decoration:none; letter-spacing:.06em;
+    }
+    .muku__buy a:hover{ background:var(--ink); color:var(--bg); }
+    .muku__fig{ margin:var(--s4) 0 0; }
+    .muku__fig img{ display:block; width:100%; height:auto; border:1px solid var(--hair); }
+    .muku__fig figcaption{ margin-top:var(--s1); }
+  </style>
+  <script>
+    function toHelp(){ if(location.hash === '#help'){ location.replace('/muku/help/'); } }
+    toHelp();
+    window.addEventListener('hashchange', toHelp);
+  </script>
+</head>
+<body>
+
+  <a class="logo" href="../" style="text-decoration:none;">mssbworks</a>
+
+  <main>
+    <section class="muku" aria-label="ムク">
+      <div class="wrap">
+        <p class="label">Tools</p>
+        <div class="muku__mark" role="img" aria-label="ムク">
+          <span class="muku__wm">muku</span>
+          <span class="muku__l1">Restaurant Tools</span>
+          <span class="muku__l2">for long life</span>
+        </div>
+
+        <div class="muku__video">
+          <iframe src="https://www.youtube-nocookie.com/embed/5B0RkLtmnhk" title="ムクの初回診断（見本のお店）" loading="lazy"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </div>
+        <p class="muku__cap">見本のお店「つばめカフェ」の7月の締めを、ムクと一緒に見ていく動画です（2分37秒）。つばめカフェは見本用に作ったお店で、実在しません。</p>
+
+
+        <div class="muku__body">
+          <p>ムクは、飲食店のレジのジャーナルデータを読んで、数字の検算と分析をし、お店との対話を通して論点を整理する道具です。Claudeに「コネクタ（MCP）」としてつないで使います。</p>
+          <p>話の終わりに、お店は今月やることを3つまで決めます。翌月は、その答え合わせから始まります。お店と話した記録は、毎月Excelに貯まっていきます。</p>
+        </div>
+
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">使えるお店</p>
+        <dl class="muku__dl">
+          <div>
+            <dt>対応しているPOSレジ</dt>
+            <dd>Airレジとでん票くんです。ほかのレジのお店は、買う前にInstagramのDM（<a href="https://www.instagram.com/tabex.co/">@tabex.co</a>）で声をかけてください。</dd>
+          </div>
+          <div>
+            <dt>要るもの</dt>
+            <dd>ご自身のClaude（Anthropic社のAI）のアカウントです。売上の巻は、無料プランでも、初回の診断から最初にやることを決めるところまで進められます。無料プランには、5時間ごとに使える量の枠があります。</dd>
+          </div>
+        </dl>
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">巻の並び</p>
+        <dl class="muku__dl">
+          <div>
+            <dt>売上の巻<small>販売中</small></dt>
+            <dd>月が締まったら、POSレジのデータをムクに渡します。ムクは数字が合っているかを確かめてから、売上・客数・客単価を時間帯ごと・平日と土日祝・店内とテイクアウトに分けて、1冊のExcelにまとめます。来月の予算も、ムクと話しながらお店が決めます。</dd>
+          </div>
+          <div>
+            <dt>原価の巻<small>準備中</small></dt>
+            <dd>レシピ・原価・仕入を1つにまとめます。毎月の納品書から食材の単価を新しくして、理論原価率を出します。Claude Code で使います。</dd>
+          </div>
+        </dl>
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">販売ページ</p>
+        <ul class="muku__buy">
+          <li><a href="/muku/go/note/">note</a></li>
+          <li><a href="/muku/go/brain/">Brain</a></li>
+        </ul>
+        <p class="muku__note">noteとBrain、どちらで買っても中身は同じです。売上の巻は980円（税込）、買い切りです。noteの販売ページでは、見本のExcelと見本のCSV、つなぎ方の説明書を、買う前に開けます。</p>
+
+        <figure class="muku__fig">
+          <a href="../img/muku_yoten.png"><img src="../img/muku_yoten.png" width="1140" height="1324" loading="lazy"
+               alt="ムクが返すExcelの1枚目。売上・客数・客単価を、前月比・前年比・予算比で並べた表"></a>
+          <figcaption class="muku__cap">ムクが毎月返すExcelの1枚目です。見本用に作った「つばめカフェ」の2026年7月で、売上は前の月の148%に伸びたのに、客単価は83%に下がっています。</figcaption>
+        </figure>
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">お預かりするもの</p>
+        <div class="muku__body">
+          <p>売上のデータと話した内容は、ご自身のClaudeの中で処理されます。ムササビのサーバーには届きません。</p>
+          <p>こちらで預かるのは、サインインのときのメールアドレスと、業態・店舗数・席数・都道府県、それと使った日と回数だけです。詳しくは<a href="/privacy/">プライバシーポリシー</a>に書いています。</p>
+        </div>
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">なぜ作ったか</p>
+        <div class="muku__body">
+          <p>お店に立っている人は、お客さんの様子もスタッフの動きも、毎日見ています。ただ、その体感を数字と突き合わせる時間が少ない。経営の側は数字を見ていても、お店で何が起きているかまでは見えない。その間で話が止まるのを、何度も見てきました。お店の人が自分たちで、毎月の数字と体感を突き合わせられるようにしたくて、ムクを作りました。</p>
+          <p>作るまでの話は、noteの連載「<a href="https://note.com/mssbworks/m/mdec38d812527">ムク開発記</a>」の第1話から第4話に書いています。新しい記事は<a href="https://note.com/mssbworks">note</a>に出して、X（<a href="https://x.com/tabex_mssbworks">@tabex_mssbworks</a>）でお知らせしています。</p>
+        </div>
+
+        <hr class="muku__rule">
+
+        <p class="muku__sub">ムクを買った方へ</p>
+        <div class="muku__body">
+          <p>うまくいかないときの窓口と、改修のお知らせの登録は<a href="/muku/help/">こちらのページ</a>です。</p>
+        </div>
+
+        <a class="muku__back" href="../">mssbworks について</a>
+      </div>
+    </section>
+    <div class="wrap">
+      <p class="muku__sub" style="margin-top:2rem"><a class="muku__link" href="/privacy/">お預かりしているものについて</a></p>
+    </div>
+</main>
+
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4fcdc5ebbac4f0f9423017c34b38ae6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

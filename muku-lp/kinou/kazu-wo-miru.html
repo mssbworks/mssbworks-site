@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>数字｜muku の機能</title>
+<link rel="canonical" href="https://mssbworks.com/muku-lp/kinou/kazu-wo-miru.html">
+<meta name="description" content="売上・原価・人件費・損益（PL）を、お店の人も本部も見ます。どの数字まで見られるかは、役職ごとに違います。">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="icon" type="image/png" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<link rel="stylesheet" href="../css/lp2.css">
+<link rel="stylesheet" href="../css/kinou.css">
+</head>
+<body>
+<a class="tobu" href="#naka">本文へ</a>
+
+<header class="obi">
+  <div class="haba">
+    <a class="wordmark" href="../" aria-label="muku について">muku</a>
+    <nav aria-label="メニュー"><a href="../#ryokin">料金</a><a class="btn" data-rondo-cta data-rondo-label="CTA 上の帯" data-uketoru data-ato hidden href="../#ryokin">料金を見る</a></nav>
+  </div>
+</header>
+
+<main id="naka">
+  <div class="haba k-atama">
+    <a class="modoru" href="../#kinou">‹ 主な機能</a>
+    <h1>数字</h1>
+    <p class="ichi">売上・原価・人件費・損益（PL）を、お店の人も本部も見ます。どの数字まで見られるかは、<span class="nw">役職ごとに違います。</span></p>
+    <nav class="jan-tabi" aria-label="機能のページ"><a href="mise-wo-mawasu.html">毎日の連絡</a><a href="kazu-wo-miru.html" aria-current="page">数字</a><a href="ryori.html">レシピ</a><a href="kazu-wo-yomu.html">育てる</a><a href="okyaku.html">お客さま</a><a href="soudan.html">オプション</a></nav>
+  </div>
+
+  <div class="haba k-narabi">
+    <section class="kinou-ko" id="uriage">
+      <div class="k-na"><h2>売上と予算</h2><span class="kara">フリーから</span></div>
+      <div class="k-naka">
+        <p>売上は、レジから出したファイルを入れます。予算はお店が組み、売上を予算・前月・前年と並べて見ます（前年はライトから）。</p>
+        <ul><li>Airレジ・Airメイト・でん票くん・ダイニーの<span class="nw">ファイルが読めます</span></li><li>フリーで見られるのは、直近3か月です</li><li>ライトからは、月の締めに Airレジと Airメイトのファイルを両方入れると、AI が売上の Excel を作ります</li></ul>
+        <figure class="e">
+          <div class="kiri" style="--y:528;--h:512"><img src="../img/mihon/uriage.webp" width="780" height="2090" loading="lazy" alt="見本のお店 café MUK 渋谷 宮益坂店の売上の画面。12月17日までの売上 5,830,060円。予算進捗 106.4%、予算との差 +348,958円、12/17 までの予算 5,481,102円、月の予算 9,440,000円"></div>
+          <figcaption>見本のお店の売上と予算</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="kinou-ko" id="yomu">
+      <div class="k-na"><h2>数字を読む練習</h2><span class="kara">フリーから</span></div>
+      <div class="k-naka">
+        <p>自分が見られる数字を使った、3択の問いが毎日出ます。</p>
+        <ul><li>フリーは1日2問、ライトからは1日5問です</li></ul>
+      </div>
+    </section>
+    <section class="kinou-ko" id="genka">
+      <div class="k-na"><h2>原価</h2><span class="kara">ライトから</span></div>
+      <div class="k-naka">
+        <p>実際の原価率を、レシピから計算した理論原価率と並べて見ます。</p>
+        <ul><li>納品書は、写真か PDF で入れると AI が読みます（インフォマートは CSV・PDF）</li><li>月の原価の Excel は、AI に頼むと、レシピと納品書から<span class="nw">作ります</span></li><li>値上がりした食材の表と、原価率が動いた要因の表があります</li></ul>
+        <figure class="e">
+          <div class="kiri" style="--y:432;--h:372"><img src="../img/mihon/genka.webp" width="780" height="2104" loading="lazy" alt="見本のお店の原価の画面。11月の実際の原価率 28.0%、理論原価率 26.6%、理論との差 +1.4pt"></div>
+          <figcaption>見本のお店の原価率</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="kinou-ko" id="jinkenhi">
+      <div class="k-na"><h2>人件費</h2><span class="kara">ライトから</span></div>
+      <div class="k-naka">
+        <p>打刻と時給から、お店の人件費が出ます。月給の人の分は、日割りで足します。</p>
+        <ul><li>一人ひとりの人件費は、給与を見られる人にだけ出ます</li><li>月の締めで、社会保険の会社負担分を手入力すると、月の人件費が確定します</li><li>freee人事労務と連携すると、freee で全員の給与が確定した月は、<span class="nw">給与の合計</span>と社会保険の<span class="nw">会社負担分</span>が<span class="nw">月の損益</span>に入ります。<span class="nw">会社負担分</span>の手入力はいりません</li><li>freee人事労務との連携は、ご希望のお店ごとに当社が設定します。追加料金はかかりません</li></ul>
+        <figure class="e">
+          <div class="kiri" style="--y:436;--h:762"><img src="../img/mihon/jinkenhi.webp" width="780" height="2956" loading="lazy" alt="見本のお店の人件費の画面。12月17日までの人件費 1,719,913円、人件費率 29.5%、人時売上 4,915円、人時生産性 3,539円。予算の欄は空"></div>
+          <figcaption>見本のお店の人件費</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="kinou-ko" id="pl">
+      <div class="k-na"><h2>損益（PL）</h2><span class="kara">ライトから</span></div>
+      <div class="k-naka">
+        <p>売上から原価・人件費・経費を引いて、月の損益を出します。</p>
+        <ul><li>請求書は、撮ると AI が読みます。経営者か、損益（PL）を編集できる人が確かめて入れます</li><li>家賃など請求書のない経費は、手入力です</li></ul>
+      </div>
+    </section>
+    <section class="kinou-ko" id="shime">
+      <div class="k-na"><h2>月の締め</h2><span class="kara">ライトから</span></div>
+      <div class="k-naka">
+        <p>月の損益を、見込みから確定にします。</p>
+        <ul><li>締めるのは、経営者・マネージャーか、任された人です</li></ul>
+      </div>
+    </section>
+    <section class="kinou-ko" id="zenten">
+      <div class="k-na"><h2>全店一覧</h2><span class="kara">スタンダードから</span></div>
+      <div class="k-naka">
+        <p>売上・FL（原価と人件費）・日報・シフト・締め・ゴールを、お店ごとに1行で見比べます。2店舗以上に登録されている人が、<span class="nw">パソコンで見ます。</span></p>
+        
+        <figure class="e zen-e">
+          <div class="kiri zen"><img src="../img/mihon/zenten.png" width="2048" height="1000" loading="lazy" alt="見本の会社の全店一覧。10店舗が1行ずつ並ぶ。渋谷 宮益坂店は、昨日の売上 412,251円、今月の売上 5,830,060円、予算比 106.4%。渋谷 桜丘店は 328,462円、4,173,637円で、予算比 97.0% が赤い字"></div>
+          <figcaption>見本の会社の全店一覧</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section class="dan shime k-shime">
+    <div class="haba">
+      <div class="shime-naka">
+        <a class="btn dai" data-rondo-cta data-rondo-label="CTA 終わり" data-uketoru href="../#ryokin">料金を見る</a>
+        <p class="hitokoto" data-mae><b>1月20日（水）提供開始</b></p>
+        <p class="hitokoto" data-ato hidden>クレジットカードは要りません。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="haba">
+    <nav aria-label="ページの一覧">
+      <a href="../">muku について</a>
+      <a href="https://muku.mssbworks.com/ryokin/">料金</a>
+      <a href="https://muku.mssbworks.com/kiyaku/">利用規約</a>
+      <a href="https://muku.mssbworks.com/privacy/">プライバシーポリシー</a>
+      <a href="https://muku.mssbworks.com/privacy/ichiran/">情報の一覧</a>
+      <a href="https://muku.mssbworks.com/tokushoho/">特定商取引法に基づく表記</a>
+    </nav>
+    <div class="ashi">
+      <p><span>お問い合わせ</span><a href="mailto:muku@mssbworks.com">muku@mssbworks.com</a></p>
+      <p><span>運営会社</span><a href="https://mssbworks.com/">株式会社ｍｓｓｂ（ムササビ）<span class="soto" aria-hidden="true">↗︎</span></a></p>
+    </div>
+  </div>
+</footer>
+<script src="../js/lp.js" data-page="muku-lp-kazu-wo-miru"></script>
+</body>
+</html>

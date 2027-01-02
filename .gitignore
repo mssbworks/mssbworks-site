@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+.wrangler/
+.preview/
+*.md
+*.jsonc
+*.json
+*.py
+*.sh
+*.txt
+!robots.txt
+.claude/
+.dev.vars
+.env*
